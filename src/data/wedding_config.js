@@ -34,13 +34,14 @@ export const ITINERARY = {
 
 export const DRESS_CODE_CONFIG = {
   titulo: "Código de vestimenta",
+  estiloVestimenta: "Elegante",
   mensaje:
     "Su presencia es lo más importante para nosotros. Pero estaremos muy agradecidos si apoyan la combinación de colores de nuestra boda :D",
-  indicacionesMujeres:
-    "Ver colores en el esquema (evitar blanco, rojo y negro)",
+  evitarColores: "¡Evitar blanco, nude y rojo!",
+  indicacionesMujeres: "Vestido o enterizo.\n Tacos, plataformas o sandalias.",
   indicacionesHombres:
-    "Traje oscuro (azul o gris), camisa clara, corbata opcional",
-  colores: ["#d4af37", "#f5f0e8", "#5a5a5a", "#8b7355", "#e8ddd0"],
+    "Traje o blazer.\nCamisa de vestir\nZapato formal o mocasines.",
+  colores: ["#606C38", "#283618", "#5a5a5a", "#8b7355", "#BC6C25"],
 };
 
 export const GIFTS_CONFIG = {
