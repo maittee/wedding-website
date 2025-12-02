@@ -12,40 +12,36 @@
 
 .section {
     background-color: var(--color-blanco);
-    padding-top: 6rem; /* py-24 */
-    padding-bottom: 6rem; /* py-24 */
+    padding-top: 6rem;
+    padding-bottom: 6rem;
 }
 
 .container {
-    max-width: 64rem; /* max-w-5xl (80rem) - Usaremos un valor más estándar */
-    max-width: 80rem; 
-    margin-left: auto; /* mx-auto */
-    margin-right: auto; /* mx-auto */
-    padding-left: 1.5rem; /* px-6 */
-    padding-right: 1.5rem; /* px-6 */
+    max-width: 64rem;
+    margin-left: auto;
+    margin-right: auto;
+    padding-left: 1.5rem;
+    padding-right: 1.5rem;
 }
 
 .header {
-    text-align: center; /* text-center */
-    margin-bottom: 4rem; /* mb-16 */
+    text-align: center;
+    margin-bottom: 4rem;
 }
 
 .title {
-    /* text-4xl mb-4 */
     font-size: 2.25rem; 
     margin-bottom: 1rem;
-    color: var(--color-oro); /* text-[#d4af37] */
+    color: var(--color-oro);
     font-family: 'Pinyon Script', cursive; /* Estilo movido desde inline */
 }
 
 .subtitle {
-    /* text-[#6b6b6b] font-light */
     color: var(--color-gris-claro); 
     font-weight: 300;
 }
 
 .eventsGrid {
-    /* grid gap-8 */
     display: grid;
     gap: 2rem; 
 }
@@ -53,16 +49,14 @@
 /* ------------------- Event Card ------------------- */
 
 .eventCard {
-    /* bg-[#faf9f7] rounded-2xl p-8 text-center border border-[#e8e6e3] */
     background-color: var(--color-beige-claro);
-    border-radius: 1rem; /* rounded-2xl */
-    padding: 2rem; /* p-8 */
+    border-radius: 1rem;
+    padding: 2rem;
     text-align: center;
     border: 1px solid var(--color-gris-borde);
 }
 
 .eventType {
-    /* text-2xl text-[#5a5a5a] font-light mb-6 tracking-wide */
     font-size: 1.5rem; 
     color: var(--color-gris-oscuro);
     font-weight: 300;
@@ -71,7 +65,6 @@
 }
 
 .dateWrapper {
-    /* flex items-center justify-center gap-2 text-[#d4af37] mb-4 */
     display: flex;
     align-items: center;
     justify-content: center;
@@ -81,18 +74,15 @@
 }
 
 .dateIcon {
-    /* w-4 h-4 */
     width: 1rem;
     height: 1rem;
 }
 
 .dateText {
-    /* text-lg */
     font-size: 1.125rem;
 }
 
 .timeWrapper {
-    /* flex items-center justify-center gap-2 text-[#5a5a5a] mb-6 */
     display: flex;
     align-items: center;
     justify-content: center;
@@ -102,24 +92,20 @@
 }
 
 .timeIcon {
-    /* w-5 h-5 */
     width: 1.25rem;
     height: 1.25rem;
 }
 
 .timeText {
-    /* text-3xl font-light */
     font-size: 1.875rem;
     font-weight: 300;
 }
 
 .locationWrapper {
-    /* mb-6 */
     margin-bottom: 1.5rem;
 }
 
 .locationTitle {
-    /* text-lg text-[#5a5a5a] font-medium mb-1 */
     font-size: 1.125rem;
     color: var(--color-gris-oscuro);
     font-weight: 500;
@@ -127,7 +113,6 @@
 }
 
 .locationAddress {
-    /* text-[#8b8b8b] text-sm flex items-center justify-center gap-1 */
     color: var(--color-gris-medio);
     font-size: 0.875rem;
     display: flex;
@@ -137,7 +122,6 @@
 }
 
 .addressIcon {
-    /* w-3 h-3 */
     width: 0.75rem;
     height: 0.75rem;
 }
@@ -145,7 +129,6 @@
 /* ------------------- Button (Simulación de Shadcn/Tailwind) ------------------- */
 
 .mapButton {
-    /* border-[#d4af37] text-[#d4af37] transition-all duration-300 */
     /* Aquí simulamos la clase 'outline' de Shadcn con estilos específicos */
     border: 1px solid var(--color-oro);
     color: var(--color-oro);
@@ -162,20 +145,17 @@
 }
 
 .mapButton:hover {
-    /* hover:bg-[#d4af37] hover:text-white */
     background-color: var(--color-oro);
     color: var(--color-blanco);
 }
 
 .mapButtonIconLeft {
-    /* w-4 h-4 mr-2 */
     width: 1rem;
     height: 1rem;
     margin-right: 0.5rem;
 }
 
 .mapButtonIconRight {
-    /* w-3 h-3 ml-2 */
     width: 0.75rem;
     height: 0.75rem;
     margin-left: 0.5rem;
@@ -185,18 +165,17 @@
 
 @media (min-width: 768px) {
     .section {
-        padding-top: 8rem; /* md:py-32 */
-        padding-bottom: 8rem; /* md:py-32 */
+        padding-top: 8rem;
+        padding-bottom: 8rem;
     }
     .title {
-        font-size: 3rem; /* md:text-5xl */
+        font-size: 3rem;
     }
     .eventsGrid {
-        /* md:grid-cols-2 gap-12 */
         grid-template-columns: repeat(2, minmax(0, 1fr));
         gap: 3rem; 
     }
     .eventCard {
-        padding: 2.5rem; /* md:p-10 */
+        padding: 2.5rem;
     }
 }
