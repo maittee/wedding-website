@@ -1,12 +1,13 @@
 import React from "react";
 import { motion } from "framer-motion";
 import styles from "./DressCodeSection.module.css";
-import { style } from "framer-motion/client";
 
 // Componente usando desestructuración de props con valores por defecto
 export default function DressCodeSection({
   titulo = "Código de vestimenta",
+  estiloVestimenta = "Elegante",
   mensaje = "Su presencia es lo más importante para nosotros! Pero estaremos muy agradecidos si apoyan la combinación de colores de nuestra boda!",
+  evitarColores = "¡Evitar blanco, rojo y negro!",
   indicacionesMujeres = "Ver colores en el esquema (evitar blanco, rojo y negro)",
   indicacionesHombres = "Traje oscuro (azul o gris), camisa clara, corbata opcional",
   colores = ["#d4af37", "#f5f0e8", "#5a5a5a", "#8b7355", "#e8ddd0"],
@@ -23,6 +24,8 @@ export default function DressCodeSection({
         >
           {/* Title */}
           <h2 className={styles.dressCodeTitle}>{titulo}</h2>
+          <p>{estiloVestimenta}</p>
+          <p className={styles.dressCodeAvoidColors}>{evitarColores}</p>
 
           {/* Message */}
           <p className={styles.dressCodeMessage}>{mensaje}</p>

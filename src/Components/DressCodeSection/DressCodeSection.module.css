@@ -46,6 +46,15 @@
   max-width: 36rem;
   margin: 0 auto;
   margin-bottom: 3rem;
+  white-space: pre-line;
+}
+
+.dressCodeAvoidColors {
+  color: var(--color-gris-claro);
+  font-weight: 600;
+  max-width: 36rem;
+  margin: 0 auto;
+  margin-bottom: 1rem;
 }
 
 /* ------------------- Paleta de colores ------------------- */
@@ -94,6 +103,7 @@
 .instructionText {
   color: var(--color-gris-claro);
   font-weight: 300;
+  white-space: pre-line;
 }
 
 /* ------------------- Media Queries (Responsividad) ------------------- */
@@ -116,7 +126,7 @@
     height: 4rem;
   }
 
-  .instructions-grid {
+  .instructionGrid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }

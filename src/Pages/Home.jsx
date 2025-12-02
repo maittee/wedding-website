@@ -26,7 +26,9 @@ export default function Home() {
       {/* Dress Code Section */}
       <DressCodeSection
         titulo={weddingConfig.DRESS_CODE_CONFIG.titulo}
+        estiloVestimenta={weddingConfig.DRESS_CODE_CONFIG.estiloVestimenta}
         mensaje={weddingConfig.DRESS_CODE_CONFIG.mensaje}
+        evitarColores={weddingConfig.DRESS_CODE_CONFIG.evitarColores}
         indicacionesMujeres={
           weddingConfig.DRESS_CODE_CONFIG.indicacionesMujeres
         }
