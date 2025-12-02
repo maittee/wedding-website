@@ -1,0 +1,122 @@
+/* Variables de Color y Estilo */
+
+:root {
+  --color-blanco: #ffffff;
+  --color-beige-claro: #faf9f7;
+  --color-gris-oscuro: #5a5a5a;
+  --color-gris-claro: #6b6b6b;
+  --color-gris-medio: #8b8b8b;
+  --color-gris-borde: #e8e6e3;
+  --color-oro: #d4af37;
+  --color-oro-transparente: rgba(212, 175, 55, 0.1);
+  --color-oro-decorativo: rgba(212, 175, 55, 0.4);
+}
+
+/* ------------------- Section & Layout ------------------- */
+
+.dressCodeSection {
+  padding-top: 6rem;
+  padding-bottom: 6rem;
+  background-color: var(--color-beige-claro);
+}
+
+.dressCodeContainer {
+  max-width: 56rem;
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: 1.5rem;
+  padding-right: 1.5rem;
+}
+
+.dressCodeHeader {
+  text-align: center;
+}
+
+/* ------------------- Título y Mensaje ------------------- */
+.dressCodeTitle {
+  font-size: 2.25rem;
+  color: var(--color-oro);
+  margin-bottom: 1rem;
+  font-family: "Pinyon Script", cursive;
+}
+
+.dressCodeMessage {
+  color: var(--color-gris-claro);
+  font-weight: 300;
+  max-width: 36rem;
+  margin: 0 auto;
+  margin-bottom: 3rem;
+}
+
+/* ------------------- Paleta de colores ------------------- */
+.colorPalette {
+  display: flex;
+  justify-content: center;
+  gap: 0.75rem;
+  margin-bottom: 3rem;
+}
+
+/* --- MUESTRA DE COLOR INDIVIDUAL (motion.div) --- */
+.colorSwatch {
+  width: 3rem;
+  height: 3rem;
+  border-radius: 9999px;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1),
+    0 2px 4px -2px rgba(0, 0, 0, 0.1);
+  border: 2px solid var(--color-blanco);
+}
+
+/* ------------------- Instrucciones ------------------- */
+.instructionGrid {
+  display: grid;
+  gap: 2rem;
+  max-width: 42rem;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.instructionCard {
+  background-color: var(--color-blanco);
+  border-radius: 1rem;
+  padding: 1rem;
+  border: 1px solid var(--color-gris-borde);
+  box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+  text-align: center;
+}
+
+.instructionTitle {
+  color: var(--color-oro);
+  font-weight: 500;
+  margin-bottom: 0.5rem;
+  font-size: 1rem;
+}
+
+.instructionText {
+  color: var(--color-gris-claro);
+  font-weight: 300;
+}
+
+/* ------------------- Media Queries (Responsividad) ------------------- */
+@media (min-width: 768px) {
+  .dressCodeSection {
+    padding-top: 8rem;
+    padding-bottom: 8rem;
+  }
+
+  .dressCodeTitle {
+    font-size: 3rem;
+  }
+
+  .colorPalette {
+    gap: 1rem;
+  }
+
+  .colorSwatch {
+    width: 4rem;
+    height: 4rem;
+  }
+
+  .instructions-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}

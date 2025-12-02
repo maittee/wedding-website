@@ -32,6 +32,17 @@ export const ITINERARY = {
   ],
 };
 
+export const DRESS_CODE_CONFIG = {
+  titulo: "Código de vestimenta",
+  mensaje:
+    "Su presencia es lo más importante para nosotros. Pero estaremos muy agradecidos si apoyan la combinación de colores de nuestra boda :D",
+  indicacionesMujeres:
+    "Ver colores en el esquema (evitar blanco, rojo y negro)",
+  indicacionesHombres:
+    "Traje oscuro (azul o gris), camisa clara, corbata opcional",
+  colores: ["#d4af37", "#f5f0e8", "#5a5a5a", "#8b7355", "#e8ddd0"],
+};
+
 export const GIFTS_CONFIG = {
   titulo: "Regalos",
   mensaje: `El mejor regalo es compartir este momento con ustedes. Si desean acompañarnos con un obsequio, 

@@ -1,0 +1,76 @@
+import React from "react";
+import { motion } from "framer-motion";
+import styles from "./DressCodeSection.module.css";
+import { style } from "framer-motion/client";
+
+// Componente usando desestructuración de props con valores por defecto
+export default function DressCodeSection({
+  titulo = "Código de vestimenta",
+  mensaje = "Su presencia es lo más importante para nosotros! Pero estaremos muy agradecidos si apoyan la combinación de colores de nuestra boda!",
+  indicacionesMujeres = "Ver colores en el esquema (evitar blanco, rojo y negro)",
+  indicacionesHombres = "Traje oscuro (azul o gris), camisa clara, corbata opcional",
+  colores = ["#d4af37", "#f5f0e8", "#5a5a5a", "#8b7355", "#e8ddd0"],
+}) {
+  return (
+    <section id="vestimenta" className={styles.dressCodeSection}>
+      <div className={styles.dressCodeContainer}>
+        <motion.div
+          initial={{ opacity: 0, y: 40 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true }}
+          transition={{ duration: 0.8 }}
+          className={styles.dressCodeHeader}
+        >
+          {/* Title */}
+          <h2 className={styles.dressCodeTitle}>{titulo}</h2>
+
+          {/* Message */}
+          <p className={styles.dressCodeMessage}>{mensaje}</p>
+
+          {/* Color palette */}
+          <div className={styles.colorPalette}>
+            {colores.map((color, index) => (
+              <motion.div
+                key={index}
+                initial={{ opacity: 0, scale: 0.8 }}
+                whileInView={{ opacity: 1, scale: 1 }}
+                viewport={{ once: true }}
+                transition={{ duration: 0.5, delay: index * 0.1 }}
+                className={styles.colorSwatch}
+                style={{ backgroundColor: color }}
+                title={`Color sugerido: ${color}`}
+              />
+            ))}
+          </div>
+
+          {/* Instructions */}
+          <div className={styles.instructionGrid}>
+            {/* Box for Women */}
+            <motion.div
+              initial={{ opacity: 0, x: -20 }}
+              whileInView={{ opacity: 1, x: 0 }}
+              viewport={{ once: true }}
+              transition={{ duration: 0.6, delay: 0.3 }}
+              className={styles.instructionCard}
+            >
+              <h3 className={styles.instructionTitle}>Para las mujeres</h3>
+              <p className={styles.instructionText}>{indicacionesMujeres}</p>
+            </motion.div>
+
+            {/* Box for Men */}
+            <motion.div
+              initial={{ opacity: 0, x: 20 }}
+              whileInView={{ opacity: 1, x: 0 }}
+              viewport={{ once: true }}
+              transition={{ duration: 0.6, delay: 0.4 }}
+              className={styles.instructionCard}
+            >
+              <h3 className={styles.instructionTitle}>Para los hombres</h3>
+              <p className={styles.instructionText}>{indicacionesHombres}</p>
+            </motion.div>
+          </div>
+        </motion.div>
+      </div>
+    </section>
+  );
+}

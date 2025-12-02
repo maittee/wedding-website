@@ -64,7 +64,7 @@
     font-size: 2.25rem; 
     margin-bottom: 1rem;
     color: var(--color-oro);
-    font-family: 'Pinyon Script', cursive; /* Estilo movido desde inline */
+    font-family: 'Pinyon Script', cursive;
 }
 
 .message {
