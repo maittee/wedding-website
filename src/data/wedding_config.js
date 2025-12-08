@@ -44,6 +44,12 @@ export const DRESS_CODE_CONFIG = {
   colores: ["#606C38", "#283618", "#5a5a5a", "#8b7355", "#BC6C25"],
 };
 
+export const COUNTDOWN_CONFIG = {
+  weddingDate: "2026-04-18",
+  backgroundImage:
+    "https://images.unsplash.com/photo-1465495976277-4387d4b0b4c6?w=1920&q=80",
+};
+
 export const GIFTS_CONFIG = {
   titulo: "Regalos",
   mensaje: `El mejor regalo es compartir este momento con ustedes. Si desean acompañarnos con un obsequio, 

@@ -1,10 +1,11 @@
 import React from "react";
+import * as weddingConfig from "../data/wedding_config.js";
+import styles from "./Home.module.css";
 import WelcomeSection from "../Components/WelcomeSection/WelcomeSection.jsx";
 import ItinerarySection from "../Components/ItinerarySection/ItinerarySection.jsx";
 import GiftSection from "../Components/GiftSection/GiftSection.jsx";
 import DressCodeSection from "../Components/DressCodeSection/DressCodeSection.jsx";
-import * as weddingConfig from "../data/wedding_config.js";
-import styles from "./Home.module.css";
+import CountdownSection from "../Components/CountdownSection/CountdownSection.jsx";
 
 export default function Home() {
   // Información de los novios
@@ -37,6 +38,14 @@ export default function Home() {
         }
         colores={weddingConfig.DRESS_CODE_CONFIG.colores}
       />
+
+      {/* Countdown Section */}
+      <CountdownSection
+        weddingDate={weddingConfig.COUNTDOWN_CONFIG.weddingDate}
+        backgroundImage={weddingConfig.COUNTDOWN_CONFIG.backgroundImage}
+      />
+
+      {/* RSVP Section */}
 
       {/* Gift Section */}
       <GiftSection
