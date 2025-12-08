@@ -1,0 +1,315 @@
+:root {
+  /* Variables de Color */
+  --color-gold: #d4af37;
+  --color-gold-hover: #c4a030;
+  --color-white: #ffffff;
+  --color-text-faded: rgba(255, 255, 255, 0.8);
+  --color-black-overlay: rgba(0, 0, 0, 0.2);
+
+  /* Variables de Tipografía */
+  --font-size-text: 0.875rem;
+  --font-size-date-sm: 1.125rem;
+  --font-size-date-md: 1.25rem;
+  --font-size-names-sm: 3rem;
+  --font-size-names-md: 4.5rem;
+  --font-size-names-lg: 5rem;
+  --letter-spacing-widest: 0.15em;
+}
+
+/* ------------------ SECCIÓN PRINCIPAL ------------------ */
+
+.heroSection {
+  position: relative;
+  height: 100vh;
+  width: 100%;
+  overflow: hidden;
+}
+
+/* Background Image */
+.backgroundImage {
+  position: absolute;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.backgroundOverlay {
+  position: absolute;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  background-color: var(--color-black-overlay);
+}
+
+/* ------------------ NAVEGACIÓN ------------------ */
+
+.navBar {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 20;
+  padding: 1.5rem;
+}
+
+.navContentWrapper {
+  max-width: 80rem;
+  margin-left: auto;
+  margin-right: auto;
+  display: flex;
+  justify-content: flex-end;
+}
+
+/* Menú Desktop */
+.desktopMenu {
+  display: none;
+  gap: 1.5rem;
+  align-items: center;
+}
+
+.menuItem {
+  font-size: var(--font-size-text);
+  letter-spacing: var(--letter-spacing-widest);
+  text-transform: uppercase;
+  transition: all 0.2s ease-in-out;
+  font-weight: 300;
+  padding-bottom: 0.25rem;
+  border-bottom: 2px solid transparent;
+}
+
+.menuItemActive {
+  color: var(--color-gold);
+  border-color: var(--color-gold);
+}
+
+.menuItemInactive {
+  color: var(--color-text-faded);
+  border-color: transparent;
+}
+
+.menuItemInactive:hover {
+  color: var(--color-gold);
+  border-color: rgba(212, 175, 55, 0.5);
+}
+
+/* Botón de Confirmación (Desktop) */
+.confirmButton {
+  cursor: pointer;
+  border: none;
+  border-radius: 0.25rem;
+
+  background-color: var(--color-gold);
+  color: var(--color-white);
+  font-size: 0.75rem;
+  letter-spacing: var(--letter-spacing-widest);
+  text-transform: uppercase;
+  font-weight: 300;
+  padding: 0.5rem 1.5rem;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease-in-out;
+}
+
+.confirmButton:hover {
+  background-color: var(--color-gold-hover);
+  box-shadow: 0 10px 15px rgba(0, 0, 0, 0.1);
+}
+
+.confirmButtonActive {
+  box-shadow: 0 0 0 2px rgba(255, 255, 255, 0.5);
+}
+
+/* Botón de Menú Móvil */
+.mobileConfirmButtonFull {
+  cursor: pointer;
+  border: none;
+  background-color: var(--color-gold);
+  color: var(--color-white);
+  font-size: 0.75rem;
+  letter-spacing: var(--letter-spacing-widest);
+  text-transform: uppercase;
+  font-weight: 300;
+  padding: 0.75rem 2rem;
+  width: 100%;
+
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  transition: background-color 0.2s ease-in-out;
+}
+
+.mobileConfirmButtonFull:hover {
+  background-color: var(--color-gold-hover);
+}
+
+.iconSize {
+  width: 1.5rem;
+  height: 1.5rem;
+}
+
+/* Menú Móvil Overlay */
+.mobileMenuOverlay {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  right: 0;
+  background-color: rgba(0, 0, 0, 0.9);
+  backdrop-filter: blur(8px);
+}
+
+.mobileMenuItemsContainer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding-top: 1rem;
+  gap: 1.5rem;
+  min-height: 0;
+}
+
+.mobileMenuItem {
+  font-size: var(--font-size-text);
+  letter-spacing: var(--letter-spacing-widest);
+  text-transform: uppercase;
+  transition: color 0.2s ease-in-out;
+  font-weight: 300;
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+.mobileMenuItemActive {
+  color: var(--color-gold);
+}
+
+.mobileMenuItemInactive {
+  color: var(--color-text-faded);
+}
+
+.mobileMenuItemInactive:hover {
+  color: var(--color-gold);
+}
+
+.mobileConfirmButton {
+  background-color: var(--color-gold);
+  color: var(--color-white);
+  font-size: 0.9rem;
+  letter-spacing: var(--letter-spacing-widest);
+  text-transform: uppercase;
+  font-weight: 300;
+  padding: 0.5rem 2rem;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.mobileConfirmButton:hover {
+  background-color: var(--color-gold-hover);
+}
+
+/* ------------------ CONTENIDO PRINCIPAL ------------------ */
+
+.heroContent {
+  position: relative;
+  z-index: 10;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  color: var(--color-white);
+  text-align: center;
+  padding-left: 1rem;
+  padding-right: 1rem;
+}
+
+/* Contenedor de Fecha */
+.dateContainer {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.dateDivider {
+  width: 3rem;
+  height: 1px;
+  background-color: var(--color-gold);
+}
+
+.dateText {
+  font-size: var(--font-size-date-sm);
+  letter-spacing: 0.3em;
+  font-weight: 300;
+  color: rgba(255, 255, 255, 0.9);
+}
+
+/* Subtítulo */
+.heroSubtitle {
+  font-size: var(--font-size-date-sm);
+  margin-bottom: 1rem;
+  font-weight: 300;
+  letter-spacing: 0.05em;
+  font-style: italic;
+  color: rgba(255, 255, 255, 0.9);
+}
+
+/* Nombres */
+.heroNames {
+  font-size: var(--font-size-names-sm);
+  font-weight: 300;
+}
+
+.namesDivider {
+  color: var(--color-gold);
+}
+
+/* Indicador de Scroll */
+.scrollIndicator {
+  position: absolute;
+  bottom: 2.5rem;
+  left: 50%;
+  transform: translateX(-50%);
+  color: rgba(255, 255, 255, 0.7);
+  transition: color 0.2s ease-in-out;
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+.scrollIndicator:hover {
+  color: var(--color-white);
+}
+
+.iconSizeLarge {
+  width: 2rem;
+  height: 2rem;
+}
+/* Media queries */
+@media (min-width: 1024px) {
+  .heroNames {
+    font-size: var(--font-size-names-lg);
+  }
+}
+
+@media (min-width: 768px) {
+  .desktopMenu {
+    display: flex;
+  }
+
+  .mobileMenuButton {
+    display: none;
+  }
+
+  .dateText {
+    font-size: var(--font-size-date-md);
+  }
+
+  .heroNames {
+    font-size: var(--font-size-names-md);
+  }
+
+  .heroSubtitle {
+    font-size: var(--font-size-date-md);
+  }
+}

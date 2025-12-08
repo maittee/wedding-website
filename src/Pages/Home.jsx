@@ -6,6 +6,7 @@ import ItinerarySection from "../Components/ItinerarySection/ItinerarySection.js
 import GiftSection from "../Components/GiftSection/GiftSection.jsx";
 import DressCodeSection from "../Components/DressCodeSection/DressCodeSection.jsx";
 import CountdownSection from "../Components/CountdownSection/CountdownSection.jsx";
+import HeroSection from "../Components/HeroSection/HeroSection.jsx";
 
 export default function Home() {
   // Información de los novios
@@ -14,6 +15,14 @@ export default function Home() {
 
   return (
     <div className={styles.mainLayout}>
+      {/* Hero Section */}
+      <HeroSection
+        fecha={weddingConfig.HERO_CONFIG.fecha}
+        nombre1={nombreNovia}
+        nombre2={nombreNovio}
+        backgroundImage={weddingConfig.HERO_CONFIG.backgroundImage}
+      />
+
       {/* Welcome Section */}
       <WelcomeSection
         titulo={weddingConfig.WELCOME_CONFIG.titulo}
