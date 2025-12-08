@@ -1,0 +1,125 @@
+/* Variables de Color */
+:root {
+  --color-oro: #d4af37;
+  --color-blanco: #ffffff;
+  --color-negro-overlay: rgba(0, 0, 0, 0.5);
+}
+
+/* Base de la Sección (Estilos de fondo y tipografía general) */
+.countdownSection {
+  position: relative;
+  padding-top: 6rem;
+  padding-bottom: 6rem;
+  overflow: hidden;
+  color: var(--color-blanco);
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+}
+
+/* Capa de Oscurecimiento (Overlay) */
+.countdownOverlay {
+  position: absolute;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  background-color: var(--color-negro-overlay);
+}
+
+/* Contenedor de Contenido (Centrado y limitación de ancho) */
+.countdownContentWrapper {
+  position: relative;
+  z-index: 10;
+  max-width: 64rem;
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: 1.5rem;
+  padding-right: 1.5rem;
+  text-align: center;
+}
+
+/* Grid de Unidades de Tiempo */
+.countdownGrid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.5rem;
+  margin-bottom: 3rem;
+}
+
+/* Estilos de la Tarjeta de Unidad de Tiempo */
+.countdownUnitCard {
+  background-color: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(4px);
+  border-radius: 0.75rem;
+  padding: 1.5rem;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+/* Valor Numérico del Contador */
+.countdownValue {
+  font-size: 2.25rem;
+  font-weight: 300;
+  color: var(--color-oro);
+  margin-bottom: 0.5rem;
+}
+
+/* Etiqueta de Texto del Contador */
+.countdownLabel {
+  font-size: 0.875rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: rgba(255, 255, 255, 0.8);
+}
+
+/* Contenedor de Información de Fecha */
+.dateInfoContainer {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.75rem;
+  font-size: 1.125rem;
+}
+
+/* Icono de Calendario */
+.dateIcon {
+  width: 1.25rem;
+  height: 1.25rem;
+  color: var(--color-oro);
+}
+
+/* Texto de Etiqueta de Fecha */
+.dateText {
+  color: rgba(255, 255, 255, 0.8);
+}
+
+/* Fecha Formateada */
+.dateDisplay {
+  color: var(--color-oro);
+  font-weight: 300;
+}
+
+/* Media queries*/
+@media (min-width: 768px) {
+  .countdownSection {
+    padding-top: 8rem;
+    padding-bottom: 8rem;
+  }
+
+  .countdownGrid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 2rem;
+  }
+
+  .countdownValue {
+    font-size: 2.5rem;
+  }
+
+  .countdownLabel {
+    font-size: 1rem;
+  }
+
+  .dateInfoContainer {
+    font-size: 1.25rem;
+  }
+}
