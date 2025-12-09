@@ -40,14 +40,22 @@ export const ITINERARY = {
 
 export const DRESS_CODE_CONFIG = {
   titulo: "Código de vestimenta",
-  estiloVestimenta: "Elegante",
+  estiloVestimenta: "Semi-formal/Cocktail",
   mensaje:
-    "Su presencia es lo más importante para nosotros. Pero estaremos muy agradecidos si apoyan la combinación de colores de nuestra boda :D",
+    "Lo que más nos llena de alegría es contar con su presencia en este día tan especial. Y si además nos acompañan siguiendo la paleta de colores de nuestra boda, estaremos doblemente agradecidos:",
   evitarColores: "¡Evitar blanco, nude y rojo!",
-  indicacionesMujeres: "Vestido o enterizo.\n Tacos, plataformas o sandalias.",
+  indicacionesMujeres:
+    "Vestido corto o midi elegante.\nEnterizo sofisticado.\nTacones, plataformas o sandalias de vestir.",
   indicacionesHombres:
-    "Traje o blazer.\nCamisa de vestir\nZapato formal o mocasines.",
-  colores: ["#606C38", "#283618", "#5a5a5a", "#8b7355", "#BC6C25"],
+    "Traje o blazer con pantalón de vestir.\nCamisa de vestir (corbata opcional).\nZapatos formales o mocasines elegantes.",
+  colores: [
+    "#606C38",
+    "#8da96dff",
+    "#7B5E2A",
+    "#BC6C25",
+    "#c29569ff",
+    "#c66d65ff",
+  ],
 };
 
 export const COUNTDOWN_CONFIG = {
@@ -59,7 +67,7 @@ export const COUNTDOWN_CONFIG = {
 export const GIFTS_CONFIG = {
   titulo: "Regalos",
   mensaje: `El mejor regalo es compartir este momento con ustedes. Si desean acompañarnos con un obsequio, 
-      pueden hacerlo mediante una transferencia. Nos ayudará a hacer realidad nuestra luna de miel soñadas ♡`,
+      pueden hacerlo mediante una transferencia. Nos ayudará a hacer realidad nuestra luna de miel soñada ♡`,
   cuentas: [
     {
       nombre: "Maitena Escalada",

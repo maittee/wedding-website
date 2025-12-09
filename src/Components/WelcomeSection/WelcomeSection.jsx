@@ -26,11 +26,11 @@ export default function WelcomeSection({
           <p className={styles.message}>{mensaje}</p>
 
           {/* Decorative line */}
-          <div className={styles.lineWrapper}>
-            <div className={styles.lineContent}>
-              <span className={styles.lineSegment} />
-              <span className={styles.lineDot} />
-              <span className={styles.lineSegment} />
+          <div className={styles.separatorWrapper}>
+            <div className={styles.separator}>
+              <span className={styles.line} />
+              <span className={styles.dot} />
+              <span className={styles.line} />
             </div>
           </div>
         </motion.div>

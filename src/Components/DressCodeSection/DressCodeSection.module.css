@@ -1,17 +1,3 @@
-/* Variables de Color y Estilo */
-
-:root {
-  --color-blanco: #ffffff;
-  --color-beige-claro: #faf9f7;
-  --color-gris-oscuro: #5a5a5a;
-  --color-gris-claro: #6b6b6b;
-  --color-gris-medio: #8b8b8b;
-  --color-gris-borde: #e8e6e3;
-  --color-oro: #d4af37;
-  --color-oro-transparente: rgba(212, 175, 55, 0.1);
-  --color-oro-decorativo: rgba(212, 175, 55, 0.4);
-}
-
 /* ------------------- Section & Layout ------------------- */
 
 .dressCodeSection {
@@ -47,13 +33,33 @@
   margin: 0 auto;
   margin-bottom: 3rem;
   white-space: pre-line;
+  font-size: 1.05rem;
 }
 
 .dressCodeAvoidColors {
-  color: var(--color-gris-claro);
-  font-weight: 600;
+  background-color: var(--color-gold);
+  color: var(--color-white);
+  font-size: 0.75rem;
   max-width: 36rem;
   margin: 0 auto;
+  margin-bottom: 1rem;
+  border: none;
+  border-radius: 0.25rem;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  padding: 0.5rem 1.5rem;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease-in-out;
+}
+
+.estiloVestimenta {
+  margin: 0;
+  font-size: 1.2rem;
+}
+
+.aclaracion {
+  color: var(--color-gris-claro);
+  margin-top: 0;
   margin-bottom: 1rem;
 }
 

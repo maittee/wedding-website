@@ -1,6 +1,12 @@
 import React from "react";
 import { motion } from "framer-motion";
-import { MapPin, Clock, Calendar, ExternalLink } from "lucide-react";
+import {
+  MapPin,
+  Clock,
+  Calendar,
+  ExternalLink,
+  CalendarHeart,
+} from "lucide-react";
 import styles from "./ItinerarySection.module.css";
 
 const defaultEvents = [
@@ -34,8 +40,18 @@ export default function ItinerarySection({ eventos = defaultEvents }) {
           transition={{ duration: 0.8 }}
           className={styles.header}
         >
+          {/* Icon */}
+          <div className="iconWrapperOuter">
+            <div className="iconWrapperInner">
+              <CalendarHeart className="appIcon" />
+            </div>
+          </div>
+
+          {/* Title */}
           <h2 className={styles.title}>Itinerario</h2>
-          <p className={styles.subtitle}>
+
+          {/* Message */}
+          <p className={styles.message}>
             No queremos que te pierdas el matrimonio por nada del mundo. Aquí
             podrás consultar siempre el itinerario del civil y de la fiesta.{" "}
           </p>

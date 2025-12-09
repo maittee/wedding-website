@@ -1,26 +1,8 @@
-:root {
-  /* Variables de Color */
-  --color-gold: #d4af37;
-  --color-gold-hover: #c4a030;
-  --color-white: #ffffff;
-  --color-text-faded: rgba(255, 255, 255, 0.8);
-  --color-black-overlay: rgba(0, 0, 0, 0.2);
-
-  /* Variables de Tipografía */
-  --font-size-text: 0.875rem;
-  --font-size-date-sm: 1.125rem;
-  --font-size-date-md: 1.25rem;
-  --font-size-names-sm: 3rem;
-  --font-size-names-md: 4.5rem;
-  --font-size-names-lg: 5rem;
-  --letter-spacing-widest: 0.15em;
-}
-
 /* ------------------ SECCIÓN PRINCIPAL ------------------ */
 
 .heroSection {
   position: relative;
-  height: 100vh;
+  height: 100dvh;
   width: 100%;
   overflow: hidden;
 }
@@ -73,18 +55,20 @@
 }
 
 .menuItem {
-  font-size: var(--font-size-text);
-  letter-spacing: var(--letter-spacing-widest);
+  font-size: 0.875rem;
+  letter-spacing: 0.15em;
   text-transform: uppercase;
   transition: all 0.2s ease-in-out;
   font-weight: 300;
   padding-bottom: 0.25rem;
   border-bottom: 2px solid transparent;
+  text-decoration: none;
 }
 
 .menuItemActive {
   color: var(--color-gold);
   border-color: var(--color-gold);
+  text-decoration: underline;
 }
 
 .menuItemInactive {
@@ -106,7 +90,7 @@
   background-color: var(--color-gold);
   color: var(--color-white);
   font-size: 0.75rem;
-  letter-spacing: var(--letter-spacing-widest);
+  letter-spacing: 0.15em;
   text-transform: uppercase;
   font-weight: 300;
   padding: 0.5rem 1.5rem;
@@ -130,12 +114,11 @@
   background-color: var(--color-gold);
   color: var(--color-white);
   font-size: 0.75rem;
-  letter-spacing: var(--letter-spacing-widest);
+  letter-spacing: 0.15em;
   text-transform: uppercase;
   font-weight: 300;
   padding: 0.75rem 2rem;
   width: 100%;
-
   box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
   transition: background-color 0.2s ease-in-out;
 }
@@ -169,8 +152,8 @@
 }
 
 .mobileMenuItem {
-  font-size: var(--font-size-text);
-  letter-spacing: var(--letter-spacing-widest);
+  font-size: 0.875rem;
+  letter-spacing: 0.15em;
   text-transform: uppercase;
   transition: color 0.2s ease-in-out;
   font-weight: 300;
@@ -187,23 +170,15 @@
   color: var(--color-text-faded);
 }
 
-.mobileMenuItemInactive:hover {
-  color: var(--color-gold);
-}
-
 .mobileConfirmButton {
   background-color: var(--color-gold);
   color: var(--color-white);
   font-size: 0.9rem;
-  letter-spacing: var(--letter-spacing-widest);
+  letter-spacing: 0.15em;
   text-transform: uppercase;
   font-weight: 300;
   padding: 0.5rem 2rem;
   box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
-}
-
-.mobileConfirmButton:hover {
-  background-color: var(--color-gold-hover);
 }
 
 /* ------------------ CONTENIDO PRINCIPAL ------------------ */
@@ -238,7 +213,7 @@
 }
 
 .dateText {
-  font-size: var(--font-size-date-sm);
+  font-size: 1.125rem;
   letter-spacing: 0.3em;
   font-weight: 300;
   color: rgba(255, 255, 255, 0.9);
@@ -246,7 +221,7 @@
 
 /* Subtítulo */
 .heroSubtitle {
-  font-size: var(--font-size-date-sm);
+  font-size: 1.125rem;
   margin-bottom: 1rem;
   font-weight: 300;
   letter-spacing: 0.05em;
@@ -256,7 +231,7 @@
 
 /* Nombres */
 .heroNames {
-  font-size: var(--font-size-names-sm);
+  font-size: 3rem;
   font-weight: 300;
 }
 
@@ -268,7 +243,6 @@
 .scrollIndicator {
   position: absolute;
   bottom: 2.5rem;
-  left: 50%;
   transform: translateX(-50%);
   color: rgba(255, 255, 255, 0.7);
   transition: color 0.2s ease-in-out;
@@ -288,7 +262,7 @@
 /* Media queries */
 @media (min-width: 1024px) {
   .heroNames {
-    font-size: var(--font-size-names-lg);
+    font-size: 5rem;
   }
 }
 
@@ -302,14 +276,14 @@
   }
 
   .dateText {
-    font-size: var(--font-size-date-md);
+    font-size: 1.25rem;
   }
 
   .heroNames {
-    font-size: var(--font-size-names-md);
+    font-size: 4.5rem;
   }
 
   .heroSubtitle {
-    font-size: var(--font-size-date-md);
+    font-size: 1.25rem;
   }
 }

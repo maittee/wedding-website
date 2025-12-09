@@ -13,12 +13,41 @@ export default function GiftsSection({
 }) {
   const [copiedIndex, setCopiedIndex] = useState(null);
 
-  const copyToClipboard = (text, value, index) => {
-    // Elimina espacios antes de copiar
-    document.execCommand("copy", false, text.replace(/\s/g, ""));
-    setCopiedIndex(index);
-    toast.success(`${value} copiado`);
-    setTimeout(() => setCopiedIndex(null), 2000);
+  const copyToClipboard = async (text, value, index) => {
+    const cleaned = text.replace(/\s/g, "");
+    try {
+      await navigator.clipboard.writeText(cleaned);
+      setCopiedIndex(index);
+      toast.success(`${value} copiado`);
+      setTimeout(() => setCopiedIndex(null), 2000);
+    } catch (err) {
+      fallbackCopy(cleaned, value, index);
+    }
+  };
+
+  const fallbackCopy = (text, value, index) => {
+    const ta = document.createElement("textarea");
+    ta.value = text;
+    ta.style.position = "fixed"; // evita scroll
+    ta.style.opacity = "0";
+    document.body.appendChild(ta);
+    ta.focus();
+    ta.select();
+
+    try {
+      const ok = document.execCommand("copy");
+      if (ok) {
+        setCopiedIndex(index);
+        toast.success(`${value} copiado`);
+        setTimeout(() => setCopiedIndex(null), 2000);
+      } else {
+        toast.error("No se pudo copiar");
+      }
+    } catch (err) {
+      toast.error("No se pudo copiar");
+      console.error(err);
+    }
+    document.body.removeChild(ta);
   };
 
   return (
@@ -32,9 +61,9 @@ export default function GiftsSection({
           className={styles.header}
         >
           {/* Icon */}
-          <div className={styles.iconWrapperOuter}>
-            <div className={styles.iconWrapperInner}>
-              <Gift className={styles.giftIcon} />
+          <div className="iconWrapperOuter">
+            <div className="iconWrapperInner">
+              <Gift className="appIcon" />
             </div>
           </div>
 
@@ -80,7 +109,7 @@ export default function GiftsSection({
               <p className={styles.bankName}>{cuenta.banco}</p>
 
               {/* -------------------- Número de Cuenta -------------------- */}
-              <p className={styles.detailsTitle}>Número de cuenta:</p>
+              <p className={styles.detailsTitle}>Número de cuenta (BBVA):</p>
               <div className={styles.accountNumberWrapper}>
                 <span className={styles.accountNumberText}>
                   {cuenta.numeroCuenta}
@@ -106,7 +135,7 @@ export default function GiftsSection({
               </div>
 
               {/* -------------------- CCI -------------------- */}
-              <p className={styles.detailsTitle}>CCI:</p>
+              <p className={styles.detailsTitle}>CCI (Otros bancos):</p>
               <div className={styles.accountNumberWrapper}>
                 <span className={styles.accountNumberText}>{cuenta.cci}</span>
                 <button
@@ -133,11 +162,11 @@ export default function GiftsSection({
         </div>
 
         {/* Decorative line */}
-        <div className={styles.separatorWrapper}>
-          <div className={styles.separator}>
-            <span className={styles.line} />
-            <span className={styles.dot} />
-            <span className={styles.line} />
+        <div className="separatorWrapper">
+          <div className="separator">
+            <span className="line" />
+            <span className="dot" />
+            <span className="line" />
           </div>
         </div>
       </div>

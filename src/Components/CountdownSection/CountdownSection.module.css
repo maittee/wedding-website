@@ -1,10 +1,3 @@
-/* Variables de Color */
-:root {
-  --color-oro: #d4af37;
-  --color-blanco: #ffffff;
-  --color-negro-overlay: rgba(0, 0, 0, 0.5);
-}
-
 /* Base de la Sección (Estilos de fondo y tipografía general) */
 .countdownSection {
   position: relative;

@@ -1,237 +1,174 @@
 /* src/Components/GiftsSection/GiftsSection.module.css */
 
-/* Variables de Color y Estilo */
-:root {
-    --color-blanco: #ffffff;
-    --color-beige-claro: #faf9f7;
-    --color-gris-oscuro: #5a5a5a;
-    --color-gris-claro: #6b6b6b;
-    --color-gris-medio: #8b8b8b;
-    --color-gris-borde: #e8e6e3;
-    --color-oro: #d4af37;
-    --color-oro-transparente: rgba(212, 175, 55, 0.1);
-    --color-oro-decorativo: rgba(212, 175, 55, 0.4);
-}
-
 /* ------------------- Section & Layout ------------------- */
 
 .section {
-    background-color: var(--color-beige-claro);
-    padding-top: 6rem;
-    padding-bottom: 6rem;
+  background-color: var(--color-beige-claro);
+  padding-top: 6rem;
+  padding-bottom: 6rem;
 }
 
 .container {
-    max-width: 56rem; 
-    margin-left: auto; 
-    margin-right: auto; 
-    padding-left: 1.5rem;
-    padding-right: 1.5rem; 
+  max-width: 56rem;
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: 1.5rem;
+  padding-right: 1.5rem;
 }
 
 .header {
-    text-align: center;
-    margin-bottom: 3rem;
-}
-
-/* ------------------- Icono Principal ------------------- */
-
-.iconWrapperOuter {
-    display: flex; 
-    justify-content: center;
-    margin-bottom: 1.5rem;
-}
-
-.iconWrapperInner {
-    width: 4rem;
-    height: 4rem;
-    background-color: var(--color-oro-transparente);
-    border-radius: 9999px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-}
-
-.giftIcon {
-    width: 2rem;
-    height: 2rem;
-    color: var(--color-oro);
+  text-align: center;
+  margin-bottom: 3rem;
 }
 
 /* ------------------- Título y Mensaje ------------------- */
 
 .title {
-    font-size: 2.25rem; 
-    margin-bottom: 1rem;
-    color: var(--color-oro);
-    font-family: 'Pinyon Script', cursive;
+  font-size: 2.25rem;
+  margin-bottom: 1rem;
+  color: var(--color-oro);
+  font-family: "Pinyon Script", cursive;
 }
 
 .message {
-    color: var(--color-gris-claro); 
-    font-weight: 300;
-    max-width: 36rem;
-    margin: 0 auto;
+  color: var(--color-gris-claro);
+  font-weight: 300;
+  max-width: 36rem;
+  margin: 0 auto;
+  font-size: 1.05rem;
 }
 
 /* ------------------- Cuentas ------------------- */
 
 .accountName {
-    font-size: 1.25rem;
-    color: var(--color-gris-oscuro);
-    font-weight: 500;
-    margin-bottom: 0.5rem;
-}   
+  font-size: 1.25rem;
+  color: var(--color-gris-oscuro);
+  font-weight: 500;
+  margin-bottom: 0.5rem;
+}
 
 .accountsGrid {
-    display: grid;
-    gap: 2rem;
+  display: grid;
+  gap: 2rem;
 }
 
 .accountCard {
-    background-color: var(--color-blanco);
-    border-radius: 1rem;
-    padding: 1rem;
-    border: 1px solid var(--color-gris-borde);
-    box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
-    text-align: center;
+  background-color: var(--color-blanco);
+  border-radius: 1rem;
+  padding: 1rem;
+  border: 1px solid var(--color-gris-borde);
+  box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+  text-align: center;
 }
 
 /* ------------------- QR Code ------------------- */
 .virtualWalletName {
-    font-size: 1rem;
-    color: var(--color-gris-claro);
-    font-weight: 500;
-    margin-bottom: 0.5rem;
+  font-size: 1rem;
+  color: var(--color-gris-claro);
+  font-weight: 500;
+  margin-bottom: 0.5rem;
 }
 
 .qrContainer {
-    width: 10rem;
-    height: 10rem;
-    margin-left: auto;
-    margin-right: auto;
-    margin-bottom: 1.5rem; 
-    border-radius: 0.75rem; 
-    overflow: hidden; 
-    background-color: var(--color-blanco);
-    padding: 0.5rem;
-    border: 1px solid var(--color-gris-borde);
+  width: 10rem;
+  height: 10rem;
+  margin-left: auto;
+  margin-right: auto;
+  margin-bottom: 1.5rem;
+  border-radius: 0.75rem;
+  overflow: hidden;
+  background-color: var(--color-blanco);
+  padding: 0.5rem;
+  border: 1px solid var(--color-gris-borde);
 }
 
 .qrImage {
-    width: 100%;
-    height: 100%;
-    object-fit: contain;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
 }
 
 .qrPlaceholder {
-    composes: qrContainer; /* Hereda tamaño y centrado */
-    background-color: var(--color-beige-claro);
-    border: 2px dashed var(--color-gris-borde);
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    padding: 0;
+  composes: qrContainer; /* Hereda tamaño y centrado */
+  background-color: var(--color-beige-claro);
+  border: 2px dashed var(--color-gris-borde);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
 }
 
 .placeholderText {
-    font-size: 0.75rem;
-    color: var(--color-gris-medio);
-    padding: 0 1rem; 
+  font-size: 0.75rem;
+  color: var(--color-gris-medio);
+  padding: 0 1rem;
 }
 
 /* ------------------- Detalles de Cuenta ------------------- */
 
 .bankName {
-    color: var(--color-gris-claro);
-    font-size: 1rem;
-    margin-bottom: 1rem;
+  color: var(--color-gris-claro);
+  font-size: 1rem;
+  margin-bottom: 1rem;
 }
 
 .detailsTitle {
-    color: var(--color-gris-medio);
-    font-size: 0.875rem;
-    margin-bottom: 1rem;
+  color: var(--color-gris-medio);
+  font-size: 0.875rem;
+  margin-bottom: 1rem;
 }
 
 .accountNumberWrapper {
-    background-color: var(--color-beige-claro);
-    border-radius: 0.5rem;
-    padding: 1rem;
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 0.75rem;
+  background-color: var(--color-beige-claro);
+  border-radius: 0.5rem;
+  padding: 1rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
 }
 
 .accountNumberText {
-    color: var(--color-gris-oscuro);
-    font-family: monospace;
-    font-size: 0.875rem;
-    letter-spacing: 0.05em;
+  color: var(--color-gris-oscuro);
+  font-family: monospace;
+  font-size: 0.875rem;
+  letter-spacing: 0.05em;
 }
 
 .copyButton {
-    padding: 0.5rem;
-    border: none;
-    background: transparent;
-    cursor: pointer;
-    border-radius: 0.5rem;
-    transition: background-color 150ms ease-in-out; 
-    color: var(--color-oro);
-    flex-shrink: 0; /* Prevenir que se encoja */
+  padding: 0.5rem;
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  border-radius: 0.5rem;
+  transition: background-color 150ms ease-in-out;
+  color: var(--color-oro);
+  flex-shrink: 0; /* Prevenir que se encoja */
 }
 
 .copyButton:hover {
-    background-color: var(--color-oro-transparente); /* hover:bg-[#d4af37]/10 */
+  background-color: var(--color-oro-transparente); /* hover:bg-[#d4af37]/10 */
 }
 
 .copyIcon {
-    width: 1.25rem; 
-    height: 1.25rem; 
-}
-
-/* ------------------- Separador Decorativo ------------------- */
-
-.separatorWrapper {
-    display: flex;
-    justify-content: center;
-    margin-top: 3rem;
-}
-
-.separator {
-    display: flex;
-    align-items: center;
-    gap: 1rem;
-}
-
-.line {
-    width: 4rem; 
-    height: 1px;
-    background-color: var(--color-oro-decorativo);
-}
-
-.dot {
-    width: 0.5rem;
-    height: 0.5rem; 
-    border-radius: 50%;
-    background-color: var(--color-oro-decorativo);
+  width: 1.25rem;
+  height: 1.25rem;
 }
 
 /* ------------------- Media Queries (Responsividad) ------------------- */
 
 @media (min-width: 768px) {
-    .section {
-        padding-top: 8rem; 
-        padding-bottom: 8rem;
-    }
-    .title {
-        font-size: 3rem;
-    }
-    .accountsGrid {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-    }
-    .accountNumberText {
-        font-size: 1rem;
-    }
+  .section {
+    padding-top: 8rem;
+    padding-bottom: 8rem;
+  }
+  .title {
+    font-size: 3rem;
+  }
+  .accountsGrid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .accountNumberText {
+    font-size: 1rem;
+  }
 }

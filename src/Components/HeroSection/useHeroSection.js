@@ -1,6 +1,6 @@
 import { useState, useEffect } from "react";
 
-// Definición del punto de quiebre (md: 768px en Tailwind)
+// Definición del punto de quiebre
 const DESKTOP_BREAKPOINT = 768;
 
 /**

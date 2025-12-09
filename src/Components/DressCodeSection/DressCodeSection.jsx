@@ -1,11 +1,12 @@
 import React from "react";
 import { motion } from "framer-motion";
+import { Shirt } from "lucide-react";
 import styles from "./DressCodeSection.module.css";
 
 // Componente usando desestructuración de props con valores por defecto
 export default function DressCodeSection({
   titulo = "Código de vestimenta",
-  estiloVestimenta = "Elegante",
+  estiloVestimenta = "Semi-formal/Cocktail",
   mensaje = "Su presencia es lo más importante para nosotros! Pero estaremos muy agradecidos si apoyan la combinación de colores de nuestra boda!",
   evitarColores = "¡Evitar blanco, rojo y negro!",
   indicacionesMujeres = "Ver colores en el esquema (evitar blanco, rojo y negro)",
@@ -22,9 +23,19 @@ export default function DressCodeSection({
           transition={{ duration: 0.8 }}
           className={styles.dressCodeHeader}
         >
+          {/* Icon */}
+          <div className="iconWrapperOuter">
+            <div className="iconWrapperInner">
+              <Shirt className="appIcon" />
+            </div>
+          </div>
+
           {/* Title */}
           <h2 className={styles.dressCodeTitle}>{titulo}</h2>
-          <p>{estiloVestimenta}</p>
+
+          {/* Dress Code */}
+          <p className={styles.estiloVestimenta}>{estiloVestimenta}</p>
+          <p className={styles.aclaracion}>La fiesta será al aire libre</p>
           <p className={styles.dressCodeAvoidColors}>{evitarColores}</p>
 
           {/* Message */}

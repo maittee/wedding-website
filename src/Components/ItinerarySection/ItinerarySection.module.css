@@ -1,181 +1,172 @@
-:root {
-    --color-blanco: #ffffff;
-    --color-beige-claro: #faf9f7;
-    --color-gris-oscuro: #5a5a5a;
-    --color-gris-claro: #6b6b6b;
-    --color-gris-medio: #8b8b8b;
-    --color-gris-borde: #e8e6e3;
-    --color-oro: #d4af37;
-}
-
 /* ------------------- Section & Layout ------------------- */
 
 .section {
-    background-color: var(--color-blanco);
-    padding-top: 6rem;
-    padding-bottom: 6rem;
+  background-color: var(--color-blanco);
+  padding-top: 6rem;
+  padding-bottom: 6rem;
 }
 
 .container {
-    max-width: 64rem;
-    margin-left: auto;
-    margin-right: auto;
-    padding-left: 1.5rem;
-    padding-right: 1.5rem;
+  max-width: 64rem;
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: 1.5rem;
+  padding-right: 1.5rem;
 }
 
 .header {
-    text-align: center;
-    margin-bottom: 4rem;
+  text-align: center;
+  margin-bottom: 4rem;
 }
 
 .title {
-    font-size: 2.25rem; 
-    margin-bottom: 1rem;
-    color: var(--color-oro);
-    font-family: 'Pinyon Script', cursive; /* Estilo movido desde inline */
+  font-size: 2.25rem;
+  margin-bottom: 1rem;
+  color: var(--color-oro);
+  font-family: "Pinyon Script", cursive; /* Estilo movido desde inline */
 }
 
-.subtitle {
-    color: var(--color-gris-claro); 
-    font-weight: 300;
+.message {
+  color: var(--color-gris-claro);
+  font-weight: 300;
+  font-size: 1.05rem;
 }
 
 .eventsGrid {
-    display: grid;
-    gap: 2rem; 
+  display: grid;
+  gap: 2rem;
 }
 
 /* ------------------- Event Card ------------------- */
 
 .eventCard {
-    background-color: var(--color-beige-claro);
-    border-radius: 1rem;
-    padding: 2rem;
-    text-align: center;
-    border: 1px solid var(--color-gris-borde);
+  background-color: var(--color-beige-claro);
+  border-radius: 1rem;
+  padding: 2rem;
+  text-align: center;
+  border: 1px solid var(--color-gris-borde);
 }
 
 .eventType {
-    font-size: 1.5rem; 
-    color: var(--color-gris-oscuro);
-    font-weight: 300;
-    margin-bottom: 1.5rem; 
-    letter-spacing: 0.025em;
+  font-size: 1.5rem;
+  color: var(--color-gris-oscuro);
+  font-weight: 300;
+  margin-bottom: 1.5rem;
+  letter-spacing: 0.025em;
 }
 
 .dateWrapper {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    gap: 0.5rem;
-    color: var(--color-oro);
-    margin-bottom: 1rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  color: var(--color-oro);
+  margin-bottom: 1rem;
 }
 
 .dateIcon {
-    width: 1rem;
-    height: 1rem;
+  width: 1rem;
+  height: 1rem;
 }
 
 .dateText {
-    font-size: 1.125rem;
+  font-size: 1.125rem;
 }
 
 .timeWrapper {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    gap: 0.5rem;
-    color: var(--color-gris-oscuro);
-    margin-bottom: 1.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  color: var(--color-gris-oscuro);
+  margin-bottom: 1.5rem;
 }
 
 .timeIcon {
-    width: 1.25rem;
-    height: 1.25rem;
+  width: 1.25rem;
+  height: 1.25rem;
 }
 
 .timeText {
-    font-size: 1.875rem;
-    font-weight: 300;
+  font-size: 1.875rem;
+  font-weight: 300;
 }
 
 .locationWrapper {
-    margin-bottom: 1.5rem;
+  margin-bottom: 1.5rem;
 }
 
 .locationTitle {
-    font-size: 1.125rem;
-    color: var(--color-gris-oscuro);
-    font-weight: 500;
-    margin-bottom: 0.25rem;
+  font-size: 1.125rem;
+  color: var(--color-gris-oscuro);
+  font-weight: 500;
+  margin-bottom: 0.25rem;
 }
 
 .locationAddress {
-    color: var(--color-gris-medio);
-    font-size: 0.875rem;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    gap: 0.25rem;
+  color: var(--color-gris-medio);
+  font-size: 0.875rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.25rem;
 }
 
 .addressIcon {
-    width: 0.75rem;
-    height: 0.75rem;
+  width: 0.75rem;
+  height: 0.75rem;
 }
 
 /* ------------------- Button (Simulación de Shadcn/Tailwind) ------------------- */
 
 .mapButton {
-    /* Aquí simulamos la clase 'outline' de Shadcn con estilos específicos */
-    border: 1px solid var(--color-oro);
-    color: var(--color-oro);
-    background-color: transparent;
-    padding: 0.5rem 1rem;
-    border-radius: 0.5rem;
-    cursor: pointer;
-    transition: all 300ms ease-in-out;
-    
-    /* Asegurar que el contenido del botón sea flexible para iconos */
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
+  /* Aquí simulamos la clase 'outline' de Shadcn con estilos específicos */
+  border: 1px solid var(--color-oro);
+  color: var(--color-oro);
+  background-color: transparent;
+  padding: 0.5rem 1rem;
+  border-radius: 0.5rem;
+  cursor: pointer;
+  transition: all 300ms ease-in-out;
+
+  /* Asegurar que el contenido del botón sea flexible para iconos */
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
 }
 
 .mapButton:hover {
-    background-color: var(--color-oro);
-    color: var(--color-blanco);
+  background-color: var(--color-oro);
+  color: var(--color-blanco);
 }
 
 .mapButtonIconLeft {
-    width: 1rem;
-    height: 1rem;
-    margin-right: 0.5rem;
+  width: 1rem;
+  height: 1rem;
+  margin-right: 0.5rem;
 }
 
 .mapButtonIconRight {
-    width: 0.75rem;
-    height: 0.75rem;
-    margin-left: 0.5rem;
+  width: 0.75rem;
+  height: 0.75rem;
+  margin-left: 0.5rem;
 }
 
 /* ------------------- Media Queries (Responsividad) ------------------- */
 
 @media (min-width: 768px) {
-    .section {
-        padding-top: 8rem;
-        padding-bottom: 8rem;
-    }
-    .title {
-        font-size: 3rem;
-    }
-    .eventsGrid {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-        gap: 3rem; 
-    }
-    .eventCard {
-        padding: 2.5rem;
-    }
+  .section {
+    padding-top: 8rem;
+    padding-bottom: 8rem;
+  }
+  .title {
+    font-size: 3rem;
+  }
+  .eventsGrid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 3rem;
+  }
+  .eventCard {
+    padding: 2.5rem;
+  }
 }
