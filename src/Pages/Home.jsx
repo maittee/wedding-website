@@ -65,8 +65,7 @@ export default function Home() {
 
       <footer className={styles.footer}>
         <p>
-          {nombreNovia} & {nombreNovio} | 2026 Nos Casamos. Todos los derechos
-          reservados. ©
+          {nombreNovia} & {nombreNovio} | 2026. Todos los derechos reservados ©
         </p>
       </footer>
     </div>
