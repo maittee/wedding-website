@@ -7,6 +7,7 @@ import GiftSection from "../Components/GiftSection/GiftSection.jsx";
 import DressCodeSection from "../Components/DressCodeSection/DressCodeSection.jsx";
 import CountdownSection from "../Components/CountdownSection/CountdownSection.jsx";
 import HeroSection from "../Components/HeroSection/HeroSection.jsx";
+import RsvpSection from "../Components/RSVPSection/RsvpSection.jsx";
 
 export default function Home() {
   // Información de los novios
@@ -55,6 +56,10 @@ export default function Home() {
       />
 
       {/* RSVP Section */}
+      <RsvpSection
+        titulo={weddingConfig.RSVP_CONFIG.titulo}
+        numeroDestino={weddingConfig.RSVP_CONFIG.numeroDestino}
+      />
 
       {/* Gift Section */}
       <GiftSection

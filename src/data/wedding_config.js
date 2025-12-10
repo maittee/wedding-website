@@ -64,6 +64,13 @@ export const COUNTDOWN_CONFIG = {
     "https://images.unsplash.com/photo-1465495976277-4387d4b0b4c6?w=1920&q=80",
 };
 
+export const RSVP_CONFIG = {
+  // Mensaje de bienvenida
+  titulo: "Confirmación de Asistencia",
+  mensaje: "Confirma tu asistencia enviando tus datos por WhatsApp.",
+  numeroDestino: "51903308659",
+};
+
 export const GIFTS_CONFIG = {
   titulo: "Regalos",
   mensaje: `El mejor regalo es compartir este momento con ustedes. Si desean acompañarnos con un obsequio, 

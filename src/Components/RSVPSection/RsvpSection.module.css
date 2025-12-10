@@ -1,0 +1,190 @@
+/* Estilos de la Sección Contenedora */
+.confirmacionWhatsAppSection {
+  padding-top: 6rem;
+  padding-bottom: 6rem;
+  background-color: var(--color-blanco);
+}
+
+/* Contenedor principal */
+.maxWidthContainer {
+  max-width: 42rem;
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: 1.5rem;
+  padding-right: 1.5rem;
+}
+
+/*Título y Mensaje */
+.headerContainer {
+  text-align: center;
+  margin-bottom: 3rem;
+}
+
+/* Título de la sección */
+.sectionTitle {
+  font-size: 2.25rem;
+  color: var(--color-gold);
+  margin-bottom: 1rem;
+  font-family: "Pinyon Script", cursive;
+  text-align: center;
+}
+
+/* Párrafo de descripción */
+.sectionDescription {
+  color: var(--color-gris-claro);
+  font-weight: 300;
+  text-align: center;
+  margin-bottom: 3rem;
+  font-size: 1.12rem;
+}
+
+/* Estilo del Formulario */
+.whatsappForm {
+  background-color: var(--color-beige-claro);
+  border-radius: 1rem;
+  padding: 2rem;
+  border: 1px solid var(--color-gris-borde);
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* Contenedor de campos de Nombre y Apellido */
+.nameFieldsContainer {
+  display: grid;
+  gap: 2.2rem;
+  margin-bottom: 1.5rem;
+}
+
+/* Etiqueta (Label) */
+.formLabel {
+  color: var(--color-gris-oscuro);
+  margin-bottom: 0.5rem;
+  display: block;
+  font-size: 1rem;
+  font-weight: 500;
+}
+
+/* Campo de entrada */
+.formInput {
+  width: 100%;
+  padding: 0.6rem 0.75rem;
+  border: 1px solid var(--color-gris-borde);
+  border-radius: 0.375rem;
+  font-size: 1rem;
+  line-height: 1.5;
+  background-color: var(--color-blanco);
+  box-shadow: 0 1px 2px 0 var(--color-black-overlay);
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.formInput:focus {
+  border-color: var(--color-gold);
+  outline: none;
+  box-shadow: 0 0 0 4px var(--color-oro-relleno);
+}
+
+/* Botón de Confirmar */
+.submitButton {
+  width: 100%;
+  background-color: var(--color-gold);
+  color: var(--color-blanco);
+  padding-top: 1rem;
+  padding-bottom: 1rem;
+  font-size: 1rem;
+  font-weight: 300;
+  letter-spacing: 0.05em;
+  border: none;
+  border-radius: 0.375rem;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.submitButton:hover:not(:disabled) {
+  background-color: var(--color-gold-hover);
+}
+
+.submitButton:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* Contenido del Botón */
+.buttonContent {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+}
+
+/* Ícono de Send dentro del botón */
+.submitIcon {
+  width: 1.25rem;
+  height: 1.25rem;
+}
+
+/* Mensaje de Nota*/
+.noteContainer {
+  margin-bottom: 2rem;
+}
+
+.noteContainer p {
+  color: var(--color-gris-claro);
+  font-size: 0.9rem;
+  text-align: center;
+}
+
+/* Estilos para la Confirmación Exitosa */
+.successCard {
+  background-color: var(--color-beige-claro);
+  border-radius: 1rem;
+  padding: 3rem;
+  border: 1px solid var(--color-gris-borde);
+  text-align: center;
+}
+
+.successIconContainer {
+  width: 4rem;
+  height: 4rem;
+  background-color: var(--color-oro-relleno);
+  border-radius: 9999px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-left: auto;
+  margin-right: auto;
+  margin-bottom: 1.5rem;
+}
+
+.successIcon {
+  width: 2rem;
+  height: 2rem;
+  color: var(--color-gold);
+}
+
+.successTitle {
+  font-size: 1.5rem;
+  color: var(--color-gris-oscuro);
+  margin-bottom: 1rem;
+}
+
+.successMessage {
+  color: var(--color-gris-claro);
+  font-weight: 300;
+}
+
+/* MEDIA QUERIES */
+@media (min-width: 768px) {
+  .confirmacionWhatsAppSection {
+    padding-top: 8rem;
+    padding-bottom: 8rem;
+  }
+  .sectionTitle {
+    font-size: 3rem;
+  }
+  .whatsappForm {
+    padding: 2.5rem;
+  }
+  .nameFieldsContainer {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
