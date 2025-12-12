@@ -55,7 +55,7 @@
   margin-bottom: 1.5rem;
 }
 
-/* Etiqueta (Label) */
+/* Form label */
 .formLabel {
   color: var(--color-gris-oscuro);
   margin-bottom: 0.5rem;
@@ -81,6 +81,49 @@
   border-color: var(--color-gold);
   outline: none;
   box-shadow: 0 0 0 4px var(--color-oro-relleno);
+}
+
+/* Contenedor de Opciones de Radio Button */
+.radioButtonOptions {
+  margin-bottom: 1.5rem;
+  padding-bottom: 1rem;
+  padding: 0 0 1rem 0;
+  border-bottom: 1px solid var(--color-gris-borde);
+  display: flex;
+  gap: 2rem;
+  justify-content: flex-start;
+  align-items: center;
+}
+
+.radioButtonOptions label {
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+  padding: 0;
+  color: var(--color-gris-oscuro);
+  font-weight: 400;
+  font-size: 1rem;
+  transition: color 0.2s;
+}
+
+/* Estilo al pasar el ratón sobre la opción */
+.radioButtonOptions label:hover {
+  color: var(--color-gold);
+}
+
+/* Estilo del input de tipo radio */
+.radioButtonOptions input[type="radio"] {
+  margin-right: 0.5rem;
+  accent-color: var(--color-gold);
+}
+
+/* Estilo para el texto de la respuesta seleccionada */
+.radioButtonOptions p {
+  margin-top: 1rem;
+  font-size: 0.9rem;
+  color: var(--color-gris-claro);
+  /* Asegura que el párrafo esté en una línea separada */
+  display: block;
 }
 
 /* Botón de Confirmar */
@@ -131,6 +174,22 @@
   color: var(--color-gris-claro);
   font-size: 0.9rem;
   text-align: center;
+}
+
+/* Hourglass - spin */
+.hourglass {
+  display: inline-block;
+  font-size: 1rem;
+  animation: spin 2s linear infinite;
+}
+
+@keyframes spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
 }
 
 /* Estilos para la Confirmación Exitosa */
@@ -186,5 +245,18 @@
   }
   .nameFieldsContainer {
     grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 340px) {
+  .radioButtonOptions {
+    flex-direction: column;
+    gap: 1rem;
+    align-items: flex-start;
+  }
+
+  .radioButtonOptions label {
+    padding: 0.3rem 0;
+    width: 100%;
   }
 }

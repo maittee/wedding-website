@@ -1,17 +1,18 @@
 import React, { useState } from "react";
 import styles from "./RsvpSection.module.css";
-import { Send, Check } from "lucide-react";
+import { Send, Check, Hourglass } from "lucide-react";
 import { handleConfirmar } from "./rsvpLogic";
 
 // Props opcionales para personalizar
 export default function RsvpSection({
   titulo = "Confirmación de Asistencia",
   mensaje = "Confirma tu asistencia enviando tus datos por WhatsApp.",
-  numeroDestino = "51903308659",
+  numeroDestino = "",
 }) {
   // Estados
   const [nombre, setNombre] = useState("");
   const [apellido, setApellido] = useState("");
+  const [respuesta, setRespuesta] = useState("");
   const [isSubmitting, setIsSubmitting] = useState(false);
   const [isSubmitted, setIsSubmitted] = useState(false);
 
@@ -20,6 +21,7 @@ export default function RsvpSection({
     nombre,
     apellido,
     numeroDestino,
+    respuesta,
     setIsSubmitting,
     setIsSubmitted,
   });
@@ -34,7 +36,7 @@ export default function RsvpSection({
             </div>
             <h3 className={styles.successTitle}>¡Gracias por confirmar!</h3>
             <p className={styles.successMessage}>
-              Revisa tu WhatsApp para enviar el mensaje. ¡Nos vemos pronto!
+              Revisa tu WhatsApp para enviar el mensaje.
             </p>
           </div>
         </div>
@@ -85,27 +87,59 @@ export default function RsvpSection({
             </div>
           </div>
 
-          {/* Mensaje de nota (Ahora usa la clase .noteContainer) */}
+          {/* Respuesta */}
+          <p className={styles.formLabel}>Respuesta *</p>
+          <div className={styles.radioButtonOptions}>
+            <label>
+              <input
+                type="radio"
+                name="confirmacion"
+                required
+                value="si"
+                checked={respuesta === "si"}
+                onChange={(e) => setRespuesta(e.target.value)}
+              />
+              Sí, asistiré
+            </label>
+            <br />
+            <label>
+              <input
+                type="radio"
+                name="confirmacion"
+                value="no"
+                checked={respuesta === "no"}
+                onChange={(e) => setRespuesta(e.target.value)}
+              />
+              No podré asistir
+            </label>
+          </div>
+
+          {/* Mensaje de nota */}
           <div className={styles.noteContainer}>
             <p>
-              Al presionar 'Enviar confirmación' serás redirigido a WhatsApp
-              para enviar el mensaje.
+              Al presionar 'Enviar respuesta' serás redirigido a WhatsApp para
+              enviar el mensaje.
             </p>
           </div>
 
           {/* Botón de envío */}
           <button
             type="submit"
-            disabled={isSubmitting || !nombre.trim() || !apellido.trim()}
+            disabled={
+              isSubmitting || !nombre.trim() || !apellido.trim() || !respuesta
+            }
             className={styles.submitButton}
           >
             {isSubmitting ? (
               <span className={styles.buttonContent}>
-                <span className="animate-spin">⏳</span> Enviando...
+                <span className={styles.hourglass}>
+                  <Hourglass></Hourglass>
+                </span>
+                Enviando...
               </span>
             ) : (
               <span className={styles.buttonContent}>
-                <Send className={styles.submitIcon} /> Enviar confirmación
+                <Send className={styles.submitIcon} /> Enviar respuesta
               </span>
             )}
           </button>

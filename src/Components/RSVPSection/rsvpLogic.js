@@ -1,5 +1,12 @@
 export const handleConfirmar =
-  ({ nombre, apellido, numeroDestino, setIsSubmitting, setIsSubmitted }) =>
+  ({
+    nombre,
+    apellido,
+    numeroDestino,
+    respuesta,
+    setIsSubmitting,
+    setIsSubmitted,
+  }) =>
   (e) => {
     e.preventDefault();
 
@@ -8,21 +15,47 @@ export const handleConfirmar =
       return;
     }
 
+    if (!respuesta.trim()) {
+      alert("Por favor, seleccione una opción valida.");
+      return;
+    }
+
+    if (respuesta !== "si" && respuesta !== "no") {
+      alert("¡Respuesta inválida!");
+      return;
+    }
+
     // Inicia el estado de carga
     setIsSubmitting(true);
 
+    var nombreCompleto = `${nombre.trim()} ${apellido.trim()}`;
+    var mensajeBase = "";
+
     // Construir el mensaje personalizado
-    const nombreCompleto = `${nombre.trim()} ${apellido.trim()}`;
-    const mensajeBase = `¡Hola! Confirmo mi asistencia a la boda. Soy ${nombreCompleto}. ¡Estoy muy emocionado/a por ser parte!`;
-    const mensajeCodificado = encodeURIComponent(mensajeBase);
+    if (respuesta === "si") {
+      mensajeBase = `¡Hola! Confirmo mi asistencia a la boda. Soy ${nombreCompleto}. ¡Estoy muy emocionado/a por ser parte!`;
+    } else if (respuesta === "no") {
+      mensajeBase = `¡Hola! Confirmo que no podré asistir a la boda. Soy ${nombreCompleto}.`;
+    } else {
+      alert("¡Respuesta invalida!");
+    }
+
+    var mensajeCodificado = encodeURIComponent(mensajeBase);
 
     // Construir la URL de WhatsApp
     const urlWhatsApp = `https://wa.me/${numeroDestino}?text=${mensajeCodificado}`;
 
-    // Redirigir al usuario y simular éxito
+    // Detectar si es un smartphone
+    const isMobile = /Android|iPhone|iPad|iPod/i.test(navigator.userAgent);
+
     setTimeout(() => {
-      // Abre la nueva pestaña o ventana de WhatsApp
-      window.open(urlWhatsApp, "_blank");
+      if (isMobile) {
+        // abre la app
+        window.location.href = urlWhatsApp;
+      } else {
+        // abre WhatsApp Web en una nueva pestaña
+        window.open(urlWhatsApp, "_blank");
+      }
 
       // Actualiza el estado para mostrar el mensaje de éxito
       setIsSubmitting(false);
