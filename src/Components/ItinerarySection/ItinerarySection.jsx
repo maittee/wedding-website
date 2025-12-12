@@ -52,8 +52,8 @@ export default function ItinerarySection({ eventos = defaultEvents }) {
 
           {/* Message */}
           <p className={styles.message}>
-            No queremos que te pierdas el matrimonio por nada del mundo. Aquí
-            podrás consultar siempre el itinerario del civil y de la fiesta.{" "}
+            No queremos que te pierdas nuestra boda por nada del mundo. Aquí
+            podrás consultar siempre el itinerario del civil y de la ceremonia.
           </p>
         </motion.div>
 
