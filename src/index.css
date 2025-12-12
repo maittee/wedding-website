@@ -30,6 +30,12 @@
   --color-oro-relleno: rgba(212, 175, 55, 0.2);*/
 }
 
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
 html,
 body {
   margin: 0;
