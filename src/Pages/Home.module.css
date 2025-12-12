@@ -1,19 +1,30 @@
 .mainLayout {
-    min-height: 100vh;
-    background-color: #ffffff;
-    font-family: ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+  min-height: 100vh;
+  background-color: #ffffff;
+  font-family: ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji",
+    "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
 }
 
 .header {
-    padding: 1rem;
-    color: #374151;
-    border-bottom: 1px solid #e5e7eb;
+  padding: 1rem;
+  color: #374151;
+  border-bottom: 1px solid #e5e7eb;
 }
 
 .footer {
-    padding-top: 2rem;
-    padding-bottom: 2rem;
-    text-align: center;
-    font-size: 0.875rem;
-    color: #6b7280;
+  padding-top: 2rem;
+  padding-bottom: 2rem;
+  text-align: center;
+  font-size: 0.875rem;
+  color: #6b7280;
+  word-wrap: break-word;
+  white-space: normal;
+  line-height: 1.4;
+}
+
+@media (max-width: 390px) {
+  .footer {
+    font-size: 0.75rem;
+    padding: 1rem;
+  }
 }
