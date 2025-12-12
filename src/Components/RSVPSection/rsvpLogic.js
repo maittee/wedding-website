@@ -33,9 +33,9 @@ export const handleConfirmar =
 
     // Construir el mensaje personalizado
     if (respuesta === "si") {
-      mensajeBase = `¡Hola! Confirmo mi asistencia a la boda. Soy ${nombreCompleto}. ¡Estoy muy emocionado/a por ser parte!`;
+      mensajeBase = `¡Hola! Soy ${nombreCompleto}. Confirmo mi asistencia a la boda. ¡Estoy muy emocionado/a por ser parte!`;
     } else if (respuesta === "no") {
-      mensajeBase = `¡Hola! Confirmo que no podré asistir a la boda. Soy ${nombreCompleto}.`;
+      mensajeBase = `¡Hola! Soy ${nombreCompleto}. Lamentablemente no podré asistir a la boda.`;
     } else {
       alert("¡Respuesta invalida!");
     }
