@@ -1,54 +1,18 @@
+// GiftsSection.jsx
 import React from "react";
 import { motion } from "framer-motion";
 import { Gift, Copy, Check } from "lucide-react";
-import { useState } from "react";
-import { toast } from "sonner";
 import styles from "./GiftSection.module.css";
+import { useCopyToClipboardLogic } from "./copyToClipboard"; // Asegúrate de que la ruta sea correcta
 
 export default function GiftsSection({
   titulo = "Regalos",
   mensaje = `El mejor regalo es compartir este momento con ustedes. Si desean acompañarnos con un obsequio, 
-  pueden hacerlo mediante una transferencia. Nos ayudará a hacer realidad nuestra luna de miel soñada ♡`,
+	pueden hacerlo mediante una transferencia. Nos ayudará a hacer realidad nuestra luna de miel soñada ♡`,
   cuentas = [],
 }) {
-  const [copiedIndex, setCopiedIndex] = useState(null);
-
-  const copyToClipboard = async (text, value, index) => {
-    const cleaned = text.replace(/\s/g, "");
-    try {
-      await navigator.clipboard.writeText(cleaned);
-      setCopiedIndex(index);
-      toast.success(`${value} copiado`);
-      setTimeout(() => setCopiedIndex(null), 2000);
-    } catch (err) {
-      fallbackCopy(cleaned, value, index);
-    }
-  };
-
-  const fallbackCopy = (text, value, index) => {
-    const ta = document.createElement("textarea");
-    ta.value = text;
-    ta.style.position = "fixed"; // evita scroll
-    ta.style.opacity = "0";
-    document.body.appendChild(ta);
-    ta.focus();
-    ta.select();
-
-    try {
-      const ok = document.execCommand("copy");
-      if (ok) {
-        setCopiedIndex(index);
-        toast.success(`${value} copiado`);
-        setTimeout(() => setCopiedIndex(null), 2000);
-      } else {
-        toast.error("No se pudo copiar");
-      }
-    } catch (err) {
-      toast.error("No se pudo copiar");
-      console.error(err);
-    }
-    document.body.removeChild(ta);
-  };
+  // 💡 Usar el custom hook que contiene el estado y la lógica de copiado
+  const [copiedIndex, copyToClipboard] = useCopyToClipboardLogic();
 
   return (
     <section id="regalos" className={styles.section}>
@@ -85,12 +49,12 @@ export default function GiftsSection({
               transition={{ duration: 0.8, delay: index * 0.2 }}
               className={styles.accountCard}
             >
-              {/* Name */}
+              {/* Name and Virtual Wallet */}
               <h3 className={styles.accountName}>{cuenta.nombre}</h3>
               <h3 className={styles.virtualWalletName}>
                 {cuenta.billeteraVirtual}
               </h3>
-              {/* QR Code */}
+              {/* ... (QR Code logic is unchanged) ... */}
               {cuenta.qrImage ? (
                 <div className={styles.qrContainer}>
                   <img
