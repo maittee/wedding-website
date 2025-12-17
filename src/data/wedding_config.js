@@ -83,7 +83,7 @@ export const GIFTS_CONFIG = {
       cci: "00219219099779606235",
       billeteraVirtual: "QR - PLIN",
       celular: "954196628 (YAPE)",
-      qrImage: "/src/assets/qr/qr_lucas.jpeg",
+      qrImage: "/qr/qr_lucas.jpeg",
     },
     {
       nombre: "Maitena Escalada",
@@ -92,7 +92,7 @@ export const GIFTS_CONFIG = {
       cci: "01112700020097103685",
       billeteraVirtual: "QR - PLIN",
       celular: "930308659 (PLIN)",
-      qrImage: "src/assets/qr/qr_maitena.jpeg",
+      qrImage: "/qr/qr_maitena.jpeg",
     },
   ],
 };
