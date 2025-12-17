@@ -45,7 +45,7 @@ export default function RsvpSection({
   }
 
   return (
-    <section id="confirmación" className={styles.confirmacionWhatsAppSection}>
+    <section id="confirmacion" className={styles.confirmacionWhatsAppSection}>
       <div className={styles.maxWidthContainer}>
         {/* Título y Mensaje */}
         <div className={styles.headerContainer}>

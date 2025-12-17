@@ -10,7 +10,7 @@ export const useHeroSectionLogic = () => {
   const [menuOpen, setMenuOpen] = useState(false);
   const [activeSection, setActiveSection] = useState("");
 
-  const menuItems = ["Itinerario", "Vestimenta"];
+  const menuItems = ["Itinerario", "Vestimenta", "Regalos"];
 
   // Cerrar el menú si se detecta un cambio a escritorio.
   useEffect(() => {
@@ -26,7 +26,7 @@ export const useHeroSectionLogic = () => {
 
   // Lógica de seguimiento de Scroll
   useEffect(() => {
-    const sections = ["itinerario", "vestimenta", "confirmacion"];
+    const sections = ["itinerario", "vestimenta", "regalos", "confirmacion"];
 
     const handleScroll = () => {
       const scrollPosition = window.scrollY + 200;
