@@ -21,7 +21,7 @@
 /* ------------------- Título y Mensaje ------------------- */
 .dressCodeTitle {
   font-size: 2.25rem;
-  color: var(--color-oro);
+  color: var(--color-principal);
   margin-bottom: 1rem;
   font-family: "Pinyon Script", cursive;
 }
@@ -37,7 +37,7 @@
 }
 
 .dressCodeAvoidColors {
-  background-color: var(--color-gold);
+  background-color: var(--color-principal);
   color: var(--color-white);
   font-size: 0.75rem;
   max-width: 36rem;
@@ -100,7 +100,7 @@
 }
 
 .instructionTitle {
-  color: var(--color-oro);
+  color: var(--color-principal);
   font-weight: 500;
   margin-bottom: 0.5rem;
   font-size: 1rem;
@@ -126,13 +126,14 @@
   .colorPalette {
     gap: 1rem;
   }
-
-  .colorSwatch {
-    width: 4rem;
-    height: 4rem;
-  }
-
   .instructionGrid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 420px) {
+  .colorSwatch {
+    width: 2.5rem;
+    height: 2.5rem;
   }
 }

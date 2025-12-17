@@ -1,5 +1,5 @@
 :root {
-  /* Colores principales y neutros */
+  /* Colores generales y neutros */
   --color-blanco: #ffffff;
   --color-beige-claro: #faf9f7;
   --color-gris-oscuro: #5a5a5a;
@@ -8,88 +8,81 @@
   --color-gris-borde: #e8e6e3;
   --color-white: #ffffff;
 
-  /* Tonos Oro/Gold */
-  --color-oro: rgb(204, 84, 4); /*rbg(204, 84, 4);*/
-  --color-gold: rgb(204, 84, 4);
-  --color-gold-hover: rgb(99, 39, 24); /*#c4a030;*/
+  /* Color principal */
+  --color-principal: rgb(204, 84, 4);
+  --color-principal-hover: rgb(99, 39, 24);
 
   /* Transparencias y Overlays */
   --color-negro-overlay: rgba(0, 0, 0, 0.5);
   --color-black-overlay: rgba(0, 0, 0, 0.2);
   --color-text-faded: rgba(255, 255, 255, 0.8);
 
-  /* Tonos Oro con Transparencia */
-  --color-oro-transparente: rgba(204, 84, 4, 0.1);
-  --color-oro-decorativo: rgba(204, 84, 4, 0.4);
-  --color-oro-suave: rgba(204, 84, 4, 0.4);
-  --color-oro-relleno: rgba(204, 84, 4, 0.2);
+  /* Color principal con Transparencia */
+  --color-principal-transparente: rgba(204, 84, 4, 0.1);
+  --color-principal-suave: rgba(204, 84, 4, 0.4);
+  --color-principal-relleno: rgba(204, 84, 4, 0.2);
 
-  /*--color-oro-transparente: rgba(212, 175, 55, 0.1);
-  --color-oro-decorativo: rgba(212, 175, 55, 0.4);
-  --color-oro-suave: rgba(212, 175, 55, 0.4);
-  --color-oro-relleno: rgba(212, 175, 55, 0.2);*/
-}
+  *,
+  *::before,
+  *::after {
+    box-sizing: border-box;
+  }
 
-*,
-*::before,
-*::after {
-  box-sizing: border-box;
-}
+  html,
+  body {
+    margin: 0;
+    padding: 0;
+    height: 100%;
+  }
 
-html,
-body {
-  margin: 0;
-  padding: 0;
-  height: 100%;
-}
+  /* ------------------- Separador Decorativo ------------------- */
 
-/* ------------------- Separador Decorativo ------------------- */
+  .separatorWrapper {
+    display: flex;
+    justify-content: center;
+    margin-top: 3rem;
+  }
 
-.separatorWrapper {
-  display: flex;
-  justify-content: center;
-  margin-top: 3rem;
-}
+  .separator {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+  }
 
-.separator {
-  display: flex;
-  align-items: center;
-  gap: 1rem;
-}
+  .line {
+    width: 4rem;
+    height: 1px;
+    background-color: var(--color-principal-decorativo);
+  }
 
-.line {
-  width: 4rem;
-  height: 1px;
-  background-color: var(--color-oro-decorativo);
-}
+  .dot {
+    width: 0.5rem;
+    height: 0.5rem;
+    border-radius: 50%;
+    background-color: var(--color-principal-decorativo);
+  }
 
-.dot {
-  width: 0.5rem;
-  height: 0.5rem;
-  border-radius: 50%;
-  background-color: var(--color-oro-decorativo);
-}
+  /* ------------------- Icono Principal ------------------- */
 
-/* ------------------- Icono Principal ------------------- */
+  .iconWrapperOuter {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 1.5rem;
+  }
 
-.iconWrapperOuter {
-  display: flex;
-  justify-content: center;
-  margin-bottom: 1.5rem;
-}
+  .iconWrapperInner {
+    width: 4rem;
+    height: 4rem;
+    background-color: var(--color-principal-transparente);
+    border-radius: 9999px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
 
-.iconWrapperInner {
-  width: 4rem;
-  height: 4rem;
-  background-color: var(--color-oro-transparente);
-  border-radius: 9999px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-}
-
-.appIcon {
-  width: 2rem;
-  height: 2rem;
-  color: var(--color-oro);
+  .appIcon {
+    width: 2rem;
+    height: 2rem;
+    color: var(--color-principal);
+  }
 }

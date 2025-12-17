@@ -26,7 +26,7 @@
 .title {
   font-size: 2.25rem;
   margin-bottom: 1rem;
-  color: var(--color-oro);
+  color: var(--color-principal);
   font-family: "Pinyon Script", cursive;
 }
 
@@ -142,12 +142,14 @@
   cursor: pointer;
   border-radius: 0.5rem;
   transition: background-color 150ms ease-in-out;
-  color: var(--color-oro);
+  color: var(--color-principal);
   flex-shrink: 0; /* Prevenir que se encoja */
 }
 
 .copyButton:hover {
-  background-color: var(--color-oro-transparente); /* hover:bg-[#d4af37]/10 */
+  background-color: var(
+    --color-principal-transparente
+  ); /* hover:bg-[#d4af37]/10 */
 }
 
 .copyIcon {

@@ -66,8 +66,8 @@
 }
 
 .menuItemActive {
-  color: var(--color-gold);
-  border-color: var(--color-gold);
+  color: var(--color-principal);
+  border-color: var(--color-principal);
   text-decoration: underline;
 }
 
@@ -77,8 +77,8 @@
 }
 
 .menuItemInactive:hover {
-  color: var(--color-gold);
-  border-color: rgba(212, 175, 55, 0.5);
+  color: var(--color-principal);
+  border-color: var(--color-principal-suave);
 }
 
 /* Botón de Confirmación (Desktop) */
@@ -87,7 +87,7 @@
   border: none;
   border-radius: 0.25rem;
 
-  background-color: var(--color-gold);
+  background-color: var(--color-principal);
   color: var(--color-white);
   font-size: 0.75rem;
   letter-spacing: 0.15em;
@@ -99,7 +99,7 @@
 }
 
 .confirmButton:hover {
-  background-color: var(--color-gold-hover);
+  background-color: var(--color-principal-hover);
   box-shadow: 0 10px 15px rgba(0, 0, 0, 0.1);
 }
 
@@ -111,7 +111,7 @@
 .mobileConfirmButtonFull {
   cursor: pointer;
   border: none;
-  background-color: var(--color-gold);
+  background-color: var(--color-principal);
   color: var(--color-white);
   font-size: 0.75rem;
   letter-spacing: 0.15em;
@@ -124,7 +124,7 @@
 }
 
 .mobileConfirmButtonFull:hover {
-  background-color: var(--color-gold-hover);
+  background-color: var(--color-principal-hover);
 }
 
 .iconSize {
@@ -163,7 +163,7 @@
 }
 
 .mobileMenuItemActive {
-  color: var(--color-gold);
+  color: var(--color-principal);
 }
 
 .mobileMenuItemInactive {
@@ -171,7 +171,7 @@
 }
 
 .mobileConfirmButton {
-  background-color: var(--color-gold);
+  background-color: var(--color-principal);
   color: var(--color-white);
   font-size: 0.9rem;
   letter-spacing: 0.15em;
@@ -209,7 +209,7 @@
 .dateDivider {
   width: 3rem;
   height: 1px;
-  background-color: var(--color-gold);
+  background-color: var(--color-principal);
 }
 
 .dateText {
@@ -236,7 +236,7 @@
 }
 
 .namesDivider {
-  color: var(--color-gold);
+  color: var(--color-principal);
 }
 
 /* Indicador de Scroll */

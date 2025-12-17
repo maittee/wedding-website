@@ -30,7 +30,7 @@ export const ITINERARY = {
       tipo: "Ceremonia",
       fecha: "18 abril 2026",
       hora: "12:00",
-      lugar: "Salon de Eventos",
+      lugar: "Casa de Eventos - Las Begonias",
       direccion: "Las Begonias 280, 15472 Chaclacayo, Lima",
       mapUrl:
         "https://www.google.com/maps/place/Las+Begonias+280,+Chaclacayo+15472,+Per%C3%BA/@-11.9686357,-76.7431681,72m/data=!3m1!1e3!4m6!3m5!1s0x9105e8cfa828d1bb:0x9005e5e6ebab2635!8m2!3d-11.968435!4d-76.7428866!16s%2Fg%2F11h_46b9g3?entry=ttu&g_ep=EgoyMDI1MTExNy4wIKXMDSoASAFQAw%3D%3D",

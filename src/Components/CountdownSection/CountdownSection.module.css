@@ -53,7 +53,7 @@
 .countdownValue {
   font-size: 2.25rem;
   font-weight: 300;
-  color: var(--color-oro);
+  color: var(--color-principal);
   margin-bottom: 0.5rem;
 }
 
@@ -78,7 +78,7 @@
 .dateIcon {
   width: 1.25rem;
   height: 1.25rem;
-  color: var(--color-oro);
+  color: var(--color-principal);
 }
 
 /* Texto de Etiqueta de Fecha */
@@ -88,7 +88,7 @@
 
 /* Fecha Formateada */
 .dateDisplay {
-  color: var(--color-oro);
+  color: var(--color-principal);
   font-weight: 300;
 }
 
