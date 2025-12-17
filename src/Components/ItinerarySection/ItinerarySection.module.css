@@ -22,7 +22,7 @@
 .title {
   font-size: 2.25rem;
   margin-bottom: 1rem;
-  color: var(--color-oro);
+  color: var(--color-principal);
   font-family: "Pinyon Script", cursive; /* Estilo movido desde inline */
 }
 
@@ -60,7 +60,7 @@
   align-items: center;
   justify-content: center;
   gap: 0.5rem;
-  color: var(--color-oro);
+  color: var(--color-principal);
   margin-bottom: 1rem;
 }
 
@@ -121,8 +121,8 @@
 
 .mapButton {
   /* Aquí simulamos la clase 'outline' de Shadcn con estilos específicos */
-  border: 1px solid var(--color-oro);
-  color: var(--color-oro);
+  border: 1px solid var(--color-principal);
+  color: var(--color-principal);
   background-color: transparent;
   padding: 0.5rem 1rem;
   border-radius: 0.5rem;
@@ -136,7 +136,7 @@
 }
 
 .mapButton:hover {
-  background-color: var(--color-oro);
+  background-color: var(--color-principal);
   color: var(--color-blanco);
 }
 
