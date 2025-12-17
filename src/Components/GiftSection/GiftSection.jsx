@@ -69,11 +69,14 @@ export default function GiftsSection({
                 </div>
               )}
 
+              {/* Celular */}
+              <p className={styles.accountNumberText}>{cuenta.celular}</p>
+
               {/* Bank */}
               <p className={styles.bankName}>{cuenta.banco}</p>
 
               {/* -------------------- Número de Cuenta -------------------- */}
-              <p className={styles.detailsTitle}>Número de cuenta (BBVA):</p>
+              <p className={styles.detailsTitle}>Número de cuenta:</p>
               <div className={styles.accountNumberWrapper}>
                 <span className={styles.accountNumberText}>
                   {cuenta.numeroCuenta}
@@ -99,7 +102,7 @@ export default function GiftsSection({
               </div>
 
               {/* -------------------- CCI -------------------- */}
-              <p className={styles.detailsTitle}>CCI (Otros bancos):</p>
+              <p className={styles.detailsTitle}>CCI (Desde otros bancos):</p>
               <div className={styles.accountNumberWrapper}>
                 <span className={styles.accountNumberText}>{cuenta.cci}</span>
                 <button

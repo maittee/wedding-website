@@ -77,20 +77,22 @@ export const GIFTS_CONFIG = {
       pueden hacerlo mediante una transferencia. Nos ayudará a hacer realidad nuestra luna de miel soñada ♡`,
   cuentas: [
     {
+      nombre: "Lucas Podestá",
+      banco: "Cuenta bancaria - BCP",
+      numeroCuenta: "19290997796062",
+      cci: "00219219099779606235",
+      billeteraVirtual: "QR - PLIN",
+      celular: "954196628 (YAPE)",
+      qrImage: "/src/assets/qr/qr_lucas.jpeg",
+    },
+    {
       nombre: "Maitena Escalada",
       banco: "Cuenta bancaria - BBVA",
       numeroCuenta: "0011-0127-0200971036",
       cci: "01112700020097103685",
-      billeteraVirtual: "PLIN",
-      qrImage: "/assets/qr/qr_maitena.png",
-    },
-    {
-      nombre: "Lucas Podestá",
-      banco: "Cuenta bancaria - BBVA",
-      numeroCuenta: "0011-0579-0230561159",
-      cci: "01157900023056115908",
-      billeteraVirtual: "YAPE",
-      qrImage: "/assets/qr/qr_lucas.png",
+      billeteraVirtual: "QR - PLIN",
+      celular: "930308659 (PLIN)",
+      qrImage: "src/assets/qr/qr_maitena.jpeg",
     },
   ],
 };
