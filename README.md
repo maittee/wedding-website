@@ -1,4 +1,3 @@
-
 # Wedding Website
 
 Este repositorio contiene una página web de boda creada con React y Vite. El contenido principal está en `src/` y el proyecto usa módulos CSS, `framer-motion` para animaciones y una estructura de componentes clara.
