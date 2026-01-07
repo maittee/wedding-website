@@ -33,7 +33,7 @@ export default function HeroSection({
       </div>
 
       {/* Navigation */}
-      <nav className={styles.navBar}>
+      <nav className={menuOpen ? `${styles.navBar} ${styles.navBarActive}` : styles.navBar}>
         <div className={styles.navContentWrapper}>
           {/* Desktop menu */}
           <div className={styles.desktopMenu}>
@@ -78,10 +78,21 @@ export default function HeroSection({
         {/* Mobile menu overlay */}
         <AnimatePresence>
           {menuOpen && (
-            <motion.div className={styles.mobileMenuOverlay}>
-              <div className={styles.mobileMenuItemsContainer}>
-                {menuItems.map((item) => (
-                  <button
+            <motion.div 
+              className={styles.mobileMenuOverlay}
+              initial={{ opacity: 0, y: -20 }}
+              animate={{ opacity: 1, y: 0 }}
+              exit={{ opacity: 0, y: -20 }}
+              transition={{ duration: 0.3 }}
+            >
+              <motion.div 
+                className={styles.mobileMenuItemsContainer}
+                initial={{ opacity: 0 }}
+                animate={{ opacity: 1 }}
+                transition={{ delay: 0.1 }}
+              >
+                {menuItems.map((item, index) => (
+                  <motion.button
                     key={item}
                     onClick={() => handleMenuClick(item)}
                     className={`${styles.mobileMenuItem} ${
@@ -89,18 +100,24 @@ export default function HeroSection({
                         ? styles.mobileMenuItemActive
                         : styles.mobileMenuItemInactive
                     }`}
+                    initial={{ opacity: 0, x: -20 }}
+                    animate={{ opacity: 1, x: 0 }}
+                    transition={{ delay: 0.1 + index * 0.05 }}
                   >
                     {item}
-                  </button>
+                  </motion.button>
                 ))}
                 {/* El botón de confirmación móvil usa una nueva clase */}
-                <button
+                <motion.button
                   onClick={handleConfirmacionClick}
                   className={styles.mobileConfirmButtonFull}
+                  initial={{ opacity: 0, scale: 0.9 }}
+                  animate={{ opacity: 1, scale: 1 }}
+                  transition={{ delay: 0.3 }}
                 >
                   Confirmación
-                </button>
-              </div>
+                </motion.button>
+              </motion.div>
             </motion.div>
           )}
         </AnimatePresence>

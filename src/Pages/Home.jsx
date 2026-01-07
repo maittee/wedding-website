@@ -59,6 +59,7 @@ export default function Home() {
       <RsvpSection
         titulo={weddingConfig.RSVP_CONFIG.titulo}
         numeroDestino={weddingConfig.RSVP_CONFIG.numeroDestino}
+        maxReservationDate={weddingConfig.RSVP_CONFIG.maxReservationDate}
       />
 
       {/* Gift Section */}

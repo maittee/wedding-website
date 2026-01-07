@@ -8,7 +8,7 @@ export default function WelcomeSection({
   mensaje = "¡Estamos súper felices! Queremos que seas parte de este momento tan especial. Se viene una fiesta inolvidable, con mucha alegría y amor ♡",
 }) {
   return (
-    <section id="bienvenida" className={styles.section}>
+    <section id="bienvenida" className={styles.welcomeSection}>
       <div className={styles.container}>
         <motion.div
           initial={{ opacity: 0, y: 40 }}

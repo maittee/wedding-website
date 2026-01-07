@@ -39,6 +39,10 @@
   padding: 1.5rem;
 }
 
+.navBarActive {
+  background-color: rgba(0, 0, 0, 0.8);
+}
+
 .navContentWrapper {
   max-width: 80rem;
   margin-left: auto;
@@ -107,10 +111,36 @@
   box-shadow: 0 0 0 2px rgba(255, 255, 255, 0.5);
 }
 
-/* Botón de Menú Móvil */
+/* Botón Hamburguesa Móvil */
+.mobileMenuButton {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  background-color: rgba(0, 0, 0, 0.4);
+  color: var(--color-white);
+  padding: 0.75rem;
+  border-radius: 0.5rem;
+  transition: all 0.3s ease-in-out;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+}
+
+.mobileMenuButton:hover {
+  background-color: rgba(0, 0, 0, 0.6);
+  border-color: var(--color-principal);
+  transform: scale(1.05);
+}
+
+.mobileMenuButton:active {
+  transform: scale(0.95);
+}
+
+/* Botón de Confirmación Móvil */
 .mobileConfirmButtonFull {
   cursor: pointer;
   border: none;
+  border-radius: 0.5rem;
   background-color: var(--color-principal);
   color: var(--color-white);
   font-size: 0.75rem;
@@ -120,11 +150,13 @@
   padding: 0.75rem 2rem;
   width: 100%;
   box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
-  transition: background-color 0.2s ease-in-out;
+  transition: all 0.3s ease-in-out;
 }
 
 .mobileConfirmButtonFull:hover {
   background-color: var(--color-principal-hover);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.2);
 }
 
 .iconSize {
@@ -138,36 +170,52 @@
   top: 100%;
   left: 0;
   right: 0;
-  background-color: rgba(0, 0, 0, 0.9);
-  backdrop-filter: blur(8px);
+  background: linear-gradient(
+    to bottom,
+    rgba(0, 0, 0, 0.95),
+    rgba(0, 0, 0, 0.85)
+  );
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.4);
 }
 
 .mobileMenuItemsContainer {
   display: flex;
   flex-direction: column;
-  align-items: center;
-  padding-top: 1rem;
-  gap: 1.5rem;
+  align-items: stretch;
+  padding: 2rem 1.5rem;
+  gap: 1rem;
   min-height: 0;
 }
 
 .mobileMenuItem {
-  font-size: 0.875rem;
   letter-spacing: 0.15em;
   text-transform: uppercase;
-  transition: color 0.2s ease-in-out;
+  transition: all 0.3s ease-in-out;
   font-weight: 300;
-  background: none;
-  border: none;
+  background: transparent;
+  border: 1px solid transparent;
+  border-radius: 0.5rem;
   cursor: pointer;
+  padding: 1rem;
+  text-align: center;
 }
 
 .mobileMenuItemActive {
   color: var(--color-principal);
+  background-color: rgba(255, 255, 255, 0.05);
+  border-color: var(--color-principal);
 }
 
 .mobileMenuItemInactive {
   color: var(--color-text-faded);
+}
+
+.mobileMenuItemInactive:hover {
+  color: var(--color-white);
+  background-color: rgba(255, 255, 255, 0.05);
+  border-color: rgba(255, 255, 255, 0.2);
+  transform: translateX(4px);
 }
 
 .mobileConfirmButton {

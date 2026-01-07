@@ -8,7 +8,7 @@ import { useCopyToClipboardLogic } from "./copyToClipboard"; // Asegúrate de qu
 export default function GiftsSection({
   titulo = "Regalos",
   mensaje = `El mejor regalo es compartir este momento con ustedes. Si desean acompañarnos con un obsequio, 
-	pueden hacerlo mediante una transferencia. Nos ayudará a hacer realidad nuestra luna de miel soñada ♡`,
+	pueden hacerlo mediante una transferencia. Muchas gracias ♡`,
   cuentas = [],
 }) {
   // 💡 Usar el custom hook que contiene el estado y la lógica de copiado

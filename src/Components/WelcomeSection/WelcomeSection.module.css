@@ -1,4 +1,6 @@
-.section {
+.welcomeSection {
+  position: relative;
+  height: 100dvh;
   background-color: var(--color-beige-claro);
   padding-top: 6rem;
   padding-bottom: 6rem;
@@ -29,7 +31,7 @@
 }
 
 .subtitle {
-  font-size: 1.5rem;
+  font-size: 1.875rem;
   color: var(--color-principal);
   margin-bottom: 2rem;
   font-family: "Pinyon Script", cursive;
@@ -71,7 +73,7 @@
 
 /* Media Queries para responsividad (md:py-32, md:text-4xl, md:text-3xl) */
 @media (min-width: 768px) {
-  .section {
+  .welcomeSection {
     padding-top: 8rem;
     padding-bottom: 8rem;
   }
@@ -79,6 +81,6 @@
     font-size: 2.25rem;
   }
   .subtitle {
-    font-size: 1.875rem;
+    font-size: 2.25rem;
   }
 }

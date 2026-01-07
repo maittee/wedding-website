@@ -1,13 +1,14 @@
 import React, { useState } from "react";
 import styles from "./RsvpSection.module.css";
-import { Send, Check, Hourglass } from "lucide-react";
+import { Send, Check, Hourglass, Rose } from "lucide-react";
 import { handleConfirmar } from "./rsvpLogic";
 
 // Props opcionales para personalizar
 export default function RsvpSection({
-  titulo = "Confirmación de Asistencia",
-  mensaje = "Confirma tu asistencia enviando tus datos por WhatsApp.",
+  titulo = "Confirmación de Asistencia a la Fiesta de Boda",
+  mensaje = "Confirma tu asistencia a la fiesta de nuestra boda enviando tus datos por WhatsApp.",
   numeroDestino = "",
+  maxReservationDate = "2026-03-29"
 }) {
   // Estados
   const [nombre, setNombre] = useState("");
@@ -22,9 +23,19 @@ export default function RsvpSection({
     apellido,
     numeroDestino,
     respuesta,
+    maxReservationDate,
     setIsSubmitting,
     setIsSubmitted,
   });
+
+  // Check if reservation period has passed
+  const isReservationClosed = new Date() > new Date(maxReservationDate);
+
+  const formatDate = (dateString) => {
+    const options = { year: 'numeric', month: 'long', day: 'numeric' };
+    const date = new Date(dateString);
+    return date.toLocaleDateString('es-ES', options);
+  }
 
   if (isSubmitted) {
     return (
@@ -51,9 +62,38 @@ export default function RsvpSection({
         <div className={styles.headerContainer}>
           <h2 className={styles.sectionTitle}>{titulo}</h2>
           <p className={styles.sectionDescription}>{mensaje}</p>
+          {/* Decorative line */}
+          <div className={styles.separatorWrapper}>
+            <div className={styles.separator}>
+              <span className={styles.line} />
+              <span className={styles.dot} />
+              <span className={styles.line} />
+            </div>
+          </div>
+          {!isReservationClosed ? (
+            <div className={styles.dateInfoContainer}>
+              <Rose className={styles.dateIcon} />
+              <span className={styles.dateText}>Fecha máxima de confirmación:&nbsp;
+                <span className={styles.dateDisplay}>
+                  {formatDate(maxReservationDate)}
+                </span>
+              </span>
+            </div>
+          ) : (
+            <div className={styles.dateInfoContainer}>
+              <Rose className={styles.dateIcon} />
+              <span className={styles.dateText}>Gracias por confirmar antes de la fecha pactada -&nbsp;
+                <span className={styles.dateDisplay}>
+                  {formatDate(maxReservationDate)}
+                </span>
+              </span>
+            </div>
+          )}
         </div>
 
+
         {/* Formulario */}
+        {!isReservationClosed && (
         <form onSubmit={confirmarHandler} className={styles.whatsappForm}>
           {/* Campos de Nombre y Apellido */}
           <div className={styles.nameFieldsContainer}>
@@ -144,6 +184,7 @@ export default function RsvpSection({
             )}
           </button>
         </form>
+        )}
       </div>
     </section>
   );
