@@ -11,7 +11,7 @@ export const WELCOME_CONFIG = {
   titulo: "¡Bienvenid@s!",
   subtitulo: "¡Adivina! ¡Nos casamos!",
   mensaje:
-    "¡Estamos súper felices! Queremos que seas parte de este momento tan especial. Se viene una fiesta inolvidable, con mucha alegría y amor ♡. Mientras esperamos que llegue el gran día, armamos esta página con todo lo que necesitas saber sobre el evento.",
+    "¡Estamos súper felices! Queremos que seas parte de este momento tan especial. Se viene una fiesta inolvidable, con mucha alegría y amor ♡. Mientras esperamos que llegue el gran día, armamos esta página con todo lo que necesitas saber sobre nuestra boda.",
 };
 
 export const ITINERARY = {
@@ -22,12 +22,11 @@ export const ITINERARY = {
       fecha: "17 abril 2026",
       hora: "10:00",
       lugar: "Municipalidad Provincial del Callao",
-      // direccion: "Jr. Paz Soldán 252, Callao 07021",
-      // mapUrl:
-      //   "https://www.google.com/maps/place/Municipalidad+Provincial+del+Callao/@-12.0635079,-77.147223,354m/data=!3m1!1e3!4m12!1m5!3m4!2zMTLCsDAzJzQ4LjciUyA3N8KwMDgnNTAuMiJX!8m2!3d-12.0635278!4d-77.1472778!3m5!1s0x9105cb9e0d061525:0x4be5d00f6ed70e08!8m2!3d-12.063538!4d-77.1472614!16s%2Fg%2F1hdyydhz3?entry=ttu&g_ep=EgoyMDI1MTExNy4wIKXMDSoASAFQAw%3D%3D",
+      direccion: "Jr. Paz Soldán 252, Callao 07021",
+      mapUrl: "https://www.google.com/maps/place/Municipalidad+Provincial+del+Callao/@-12.0635079,-77.147223,354m/data=!3m1!1e3!4m12!1m5!3m4!2zMTLCsDAzJzQ4LjciUyA3N8KwMDgnNTAuMiJX!8m2!3d-12.0635278!4d-77.1472778!3m5!1s0x9105cb9e0d061525:0x4be5d00f6ed70e08!8m2!3d-12.063538!4d-77.1472614!16s%2Fg%2F1hdyydhz3?entry=ttu&g_ep=EgoyMDI1MTExNy4wIKXMDSoASAFQAw%3D%3D",
     },
     {
-      tipo: "Fiesta de Boda",
+      tipo: "Fiesta de Casamiento",
       fecha: "18 abril 2026",
       hora: "12:00",
       lugar: "Casa de Eventos - Las Begonias",
@@ -65,8 +64,8 @@ export const COUNTDOWN_CONFIG = {
 };
 
 export const RSVP_CONFIG = {
-  // Mensaje de bienvenida
-  titulo: "Confirmación de Asistencia a la Fiesta de Boda",
+  // Mensaje de confirmación
+  titulo: "Confirmación de Asistencia a la Fiesta",
   mensaje: "Confirma tu asistencia a la fiesta de nuestra boda enviando tus datos por WhatsApp.",
   numeroDestino: "51903308659",
   maxReservationDate: "2026-03-29",
@@ -74,8 +73,8 @@ export const RSVP_CONFIG = {
 
 export const GIFTS_CONFIG = {
   titulo: "Regalos",
-  mensaje: `El mejor regalo es compartir este momento con ustedes. Si desean acompañarnos con un obsequio, 
-      pueden hacerlo mediante una transferencia. Muchas gracias ♡`,
+  mensaje: "El mejor regalo es compartir este momento con ustedes. Si desean acompañarnos con un obsequio, 
+      pueden hacerlo mediante una transferencia. Muchas gracias ♡",
   cuentas: [
     {
       nombre: "Lucas Podestá",
