@@ -11,16 +11,15 @@ import styles from "./ItinerarySection.module.css";
 
 const defaultEvents = [
   {
-    tipo: "Civil",
+    tipo: "Ceremonia Civil",
     fecha: "17 abril 2026",
     hora: "10:00",
     lugar: "Municipalidad Provincial del Callao",
-    // direccion: "Jr. Paz Soldán 252, Callao 07021",
-    // mapUrl:
-    //   "https://www.google.com/maps/place/Municipalidad+Provincial+del+Callao/@-12.0635079,-77.147223,354m/data=!3m1!1e3!4m12!1m5!3m4!2zMTLCsDAzJzQ4LjciUyA3N8KwMDgnNTAuMiJX!8m2!3d-12.0635278!4d-77.1472778!3m5!1s0x9105cb9e0d061525:0x4be5d00f6ed70e08!8m2!3d-12.063538!4d-77.1472614!16s%2Fg%2F1hdyydhz3?entry=ttu&g_ep=EgoyMDI1MTExNy4wIKXMDSoASAFQAw%3D%3D",
+     direccion: "Jr. Paz Soldán 252, Callao 07021",
+     mapUrl: "https://www.google.com/maps/place/Municipalidad+Provincial+del+Callao/@-12.0635079,-77.147223,354m/data=!3m1!1e3!4m12!1m5!3m4!2zMTLCsDAzJzQ4LjciUyA3N8KwMDgnNTAuMiJX!8m2!3d-12.0635278!4d-77.1472778!3m5!1s0x9105cb9e0d061525:0x4be5d00f6ed70e08!8m2!3d-12.063538!4d-77.1472614!16s%2Fg%2F1hdyydhz3?entry=ttu&g_ep=EgoyMDI1MTExNy4wIKXMDSoASAFQAw%3D%3D",
   },
   {
-    tipo: "Fiesta",
+    tipo: "Fiesta de Casamiento",
     fecha: "18 abril 2026",
     hora: "12:00",
     lugar: "Salon de Eventos",
@@ -53,7 +52,7 @@ export default function ItinerarySection({ eventos = defaultEvents }) {
           {/* Message */}
           <p className={styles.message}>
             No queremos que te pierdas nuestra boda por nada del mundo. Aquí
-            podrás consultar siempre el itinerario del civil y de la ceremonia.
+            podrás consultar siempre el itinerario del civil y de la celebración.
           </p>
         </motion.div>
 
