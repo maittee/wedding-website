@@ -11,7 +11,8 @@ export const WELCOME_CONFIG = {
   titulo: "¡Bienvenid@s!",
   subtitulo: "¡Adivina! ¡Nos casamos!",
   mensaje:
-    "¡Estamos súper felices! Queremos que seas parte de este momento tan especial. Se viene una fiesta inolvidable, con mucha alegría y amor ♡. Mientras esperamos que llegue el gran día, armamos esta página con todo lo que necesitas saber sobre nuestra boda.",
+    `¡Estamos súper felices! Queremos que seas parte de este momento tan especial. Se viene una fiesta inolvidable, con mucha alegría y amor ♡.
+    Mientras esperamos que llegue el gran día, armamos esta página con todo lo que necesitas saber sobre nuestra boda.`,
 };
 
 export const ITINERARY = {
@@ -73,8 +74,8 @@ export const RSVP_CONFIG = {
 
 export const GIFTS_CONFIG = {
   titulo: "Regalos",
-  mensaje: "El mejor regalo es compartir este momento con ustedes. Si desean acompañarnos con un obsequio, 
-      pueden hacerlo mediante una transferencia. Muchas gracias ♡",
+  mensaje: `El mejor regalo es compartir este momento con ustedes. Si desean acompañarnos con un obsequio, 
+      pueden hacerlo mediante una transferencia. Muchas gracias ♡`,
   cuentas: [
     {
       nombre: "Lucas Podestá",
