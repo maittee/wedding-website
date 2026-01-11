@@ -3,7 +3,7 @@
 export const HERO_CONFIG = {
   fecha: "18 abril 2026",
   backgroundImage:
-    "./public/Wedding_Background.jpg",
+    "./public/img/Wedding_Background.jpg",
 };
 
 export const WELCOME_CONFIG = {
@@ -61,7 +61,7 @@ export const DRESS_CODE_CONFIG = {
 export const COUNTDOWN_CONFIG = {
   weddingDate: "2026-04-18",
   backgroundImage:
-    "https://images.unsplash.com/photo-1465495976277-4387d4b0b4c6?w=1920&q=80",
+    "./public/img/Countdown_Background.jpg",
 };
 
 export const RSVP_CONFIG = {
