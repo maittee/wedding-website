@@ -28,14 +28,22 @@ export default function RsvpSection({
     setIsSubmitted,
   });
 
-  // Check if reservation period has passed
-  const isReservationClosed = new Date() > new Date(maxReservationDate);
+// Convierte YYYY-MM-DD a fecha local
+const parseLocalDate = (dateString) => {
+  const [year, month, day] = dateString.split('-').map(Number);
+  return new Date(year, month - 1, day);
+};
+  
+// Check if reservation period has passed
+const isReservationClosed = new Date() > parseLocalDate(maxReservationDate);
 
-  const formatDate = (dateString) => {
-    const options = { year: 'numeric', month: 'long', day: 'numeric' };
-    const date = new Date(dateString);
-    return date.toLocaleDateString('es-PE', options);
-  }
+const formatDate = (dateString) => {
+  const options = { year: 'numeric', month: 'long', day: 'numeric' };
+  const date = parseLocalDate(dateString);
+  return date.toLocaleDateString('es-PE', options);
+};
+  
+
 
   if (isSubmitted) {
     return (
