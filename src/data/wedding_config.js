@@ -40,9 +40,9 @@ export const ITINERARY = {
 
 export const DRESS_CODE_CONFIG = {
   titulo: "Código de vestimenta",
-  estiloVestimenta: "Semi-formal/Cocktail",
+  estiloVestimenta: "Semi-formal/Cocktail • Campestre",
   mensaje:
-    "Lo que más nos llena de alegría es contar con tu presencia en este día tan especial. Y además, si se animan a acompañarnos con los colores de nuestra boda, será un gesto que valoraremos muchísimo:",
+    "Lo que más nos llena de alegría es contar con tu presencia en este día tan especial. Nos encantaría que nos acompañes con una paleta de tonos neutros y tierra en sintonía con el entorno de campo.",
   evitarColores: "¡Evitar blanco, nude y rojo!",
   indicacionesMujeres:
     "Vestido corto o midi elegante.\nEnterizo sofisticado.\nTacones, plataformas o sandalias de vestir.",
