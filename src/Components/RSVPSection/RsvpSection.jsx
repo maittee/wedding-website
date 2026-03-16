@@ -8,7 +8,7 @@ export default function RsvpSection({
   titulo = "Confirmación de Asistencia a la Fiesta de Boda",
   mensaje = "Confirma tu asistencia a la fiesta de nuestra boda enviando tus datos por WhatsApp.",
   numeroDestino = "",
-  maxReservationDate = "2026-03-29"
+  maxReservationDate = "2026-03-24"
 }) {
   // Estados
   const [nombre, setNombre] = useState("");
