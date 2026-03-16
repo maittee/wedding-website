@@ -35,7 +35,7 @@ export default function DressCodeSection({
 
           {/* Dress Code */}
           <p className={styles.estiloVestimenta}>{estiloVestimenta}</p>
-          <p className={styles.aclaracion}>La ceremonia será al aire libre</p>
+          <p className={styles.aclaracion}>La ceremonia y celebración será de día al aire libre</p>
           <p className={styles.dressCodeAvoidColors}>{evitarColores}</p>
 
           {/* Message */}
