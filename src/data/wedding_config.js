@@ -72,7 +72,7 @@ export const RSVP_CONFIG = {
   titulo: "Confirmación de Asistencia a la Fiesta",
   mensaje: "Confirma tu asistencia a la fiesta de nuestra boda enviando tus datos por WhatsApp.",
   numeroDestino: "51903308659",
-  maxReservationDate: "2026-03-25",
+  maxReservationDate: "2026-03-24",
 };
 
 export const GIFTS_CONFIG = {
