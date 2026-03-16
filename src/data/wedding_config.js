@@ -42,19 +42,22 @@ export const DRESS_CODE_CONFIG = {
   titulo: "Código de vestimenta",
   estiloVestimenta: "Semi-formal/Cocktail • Campestre",
   mensaje:
-    "Lo que más nos llena de alegría es contar con tu presencia en este día tan especial. Nos encantaría que nos acompañes con una paleta de tonos neutros y tierra en sintonía con el entorno de campo.",
+    "Lo que más nos llena de alegría es contar con tu presencia en este día tan especial. Nos encantaría que nos acompañes con una paleta de tonos neutros y tierra en sintonía con el entorno de campo. \nPD: Puede ser un detalle o accesorio también.",
   evitarColores: "¡Evitar blanco, nude y rojo!",
   indicacionesMujeres:
     "Vestido corto o midi elegante.\nEnterizo sofisticado.\nTacones, plataformas o sandalias de vestir.",
   indicacionesHombres:
     "Traje o blazer con pantalón de vestir.\nCamisa de vestir (corbata opcional).\nZapatos formales o mocasines elegantes.",
   colores: [
-    "#606C38",
-    "#8da96dff",
+    "#87986A",
+    "#556B2F",
+    "#6B705C",
+    "#A68A64",
+    "#8E8D8A",
     "#7B5E2A",
+    "#C07A63",
     "#BC6C25",
-    "#c29569ff",
-    "#c66d65ff",
+    "#7B3F00"
   ],
 };
 
