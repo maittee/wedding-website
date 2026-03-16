@@ -1,8 +1,7 @@
-
 # Wedding Website
 
 Este repositorio contiene una página web de boda creada con React y Vite. El contenido principal está en `src/` y el proyecto usa módulos CSS, `framer-motion` para animaciones y una estructura de componentes clara.
-
+ 
 **Cómo ejecutar**
 
 - Instalar dependencias:
@@ -49,10 +48,7 @@ Abrir el navegador en la URL que muestra Vite (por defecto `http://localhost:517
 - `src/data/wedding_config.js`: centraliza datos de la boda — editar aquí permite actualizar fechas, lugares y textos sin tocar componentes.
 
 **Notas y depuración**
-
-- Si una sección no aparece en pantalla, abrir la consola del navegador (F12) para ver errores. Un error común es usar un componente JSX no definido (por ejemplo `<Heart />`) — eso lanza un `ReferenceError` y puede evitar que la sección se renderice.
 - Los estilos por sección usan CSS Modules (`*.module.css`) para evitar colisiones de clases.
-
 
 ---
  

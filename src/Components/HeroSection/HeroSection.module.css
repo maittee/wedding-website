@@ -271,7 +271,7 @@
 .heroSubtitle {
   font-size: 1.125rem;
   margin-bottom: 1rem;
-  font-weight: 300;
+  font-weight: 600;
   letter-spacing: 0.05em;
   font-style: italic;
   color: rgba(255, 255, 255, 0.9);
@@ -325,6 +325,7 @@
 
   .dateText {
     font-size: 1.25rem;
+    font-weight: 600;
   }
 
   .heroNames {

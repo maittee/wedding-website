@@ -43,6 +43,7 @@ export default function DressCodeSection({
 
           {/* Color palette */}
           <div className={styles.colorPalette}>
+            <p classname={styles.estiloVestimenta}>Paleta de colores:</p>
             {colores.map((color, index) => (
               <motion.div
                 key={index}

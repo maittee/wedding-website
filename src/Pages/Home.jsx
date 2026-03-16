@@ -55,18 +55,18 @@ export default function Home() {
         backgroundImage={weddingConfig.COUNTDOWN_CONFIG.backgroundImage}
       />
 
-      {/* RSVP Section */}
-      <RsvpSection
-        titulo={weddingConfig.RSVP_CONFIG.titulo}
-        numeroDestino={weddingConfig.RSVP_CONFIG.numeroDestino}
-        maxReservationDate={weddingConfig.RSVP_CONFIG.maxReservationDate}
-      />
-
       {/* Gift Section */}
       <GiftSection
         titulo={weddingConfig.GIFTS_CONFIG.titulo}
         mensaje={weddingConfig.GIFTS_CONFIG.mensaje}
         cuentas={weddingConfig.GIFTS_CONFIG.cuentas}
+      />
+
+      {/* RSVP Section */}
+      <RsvpSection
+        titulo={weddingConfig.RSVP_CONFIG.titulo}
+        numeroDestino={weddingConfig.RSVP_CONFIG.numeroDestino}
+        maxReservationDate={weddingConfig.RSVP_CONFIG.maxReservationDate}
       />
 
       <footer className={styles.footer}>
